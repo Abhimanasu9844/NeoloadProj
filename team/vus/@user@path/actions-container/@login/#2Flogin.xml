@@ -1,0 +1,157 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/login"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/bbd5324a-95f0-4b8d-93eb-41d6942607ab.zip"
+    slaProfileEnabled="false" thinkTime="5303"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="bbd5324a-95f0-4b8d-93eb-41d6942607ab">
+    <embedded-action>9b253f0e-3e39-498a-b49e-52ae66562336</embedded-action>
+    <embedded-action>3e05ffa9-8f2a-460c-bd71-8a747a5205a3</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_bbd5324a-95f0-4b8d-93eb-41d6942607ab.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/login" path="/login" postCharset="iso-8859-1"
+    postType="1"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/bbd5324a-95f0-4b8d-93eb-41d6942607ab.zip"
+    recordedResponseCode="302"
+    refererUid="87572e2b-356b-46c7-8445-bc5ba8368b84" responseSize="0"
+    serverUid="auth.tmsladcp.com" slaProfileEnabled="false"
+    uid="9b253f0e-3e39-498a-b49e-52ae66562336" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[X2NzcmY9Zjk1ZjM4M2UtZGIwNS00YmY1LWEyODUtMjhjOTVlYTQ4ZmFjJnVzZXJuYW1lPVA5OTk5MDAxVCZwYXNzd29yZD0ke0F1dG9QYXNzd29yZF8xfSZjb2duaXRvQXNmRGF0YT1leUp3WVhsc2IyRmtJam9pZTF3aVkyOXVkR1Y0ZEVSaGRHRmNJanA3WENKVmMyVnlRV2RsYm5SY0lqcGNJazF2ZW1sc2JHRXZOUzR3SUNoWGFXNWtiM2R6SUU1VUlERXdMakE3SUZkcGJqWTBPeUI0TmpRcElFRndjR3hsVjJWaVMybDBMelV6Tnk0ek5pQW9TMGhVVFV3c0lHeHBhMlVnUjJWamEyOHBJRU5vY205dFpTOHhOREl1TUM0d0xqQWdVMkZtWVhKcEx6VXpOeTR6Tmx3aUxGd2lSR1YyYVdObFNXUmNJanBjSW5sM05XTnlhM3BwYm5ZemFqVTBhSEIzZVd3eE9qRTNORFE1TmpjeU1qWTROak5jSWl4Y0lrUmxkbWxqWlV4aGJtZDFZV2RsWENJNlhDSmxiaTFWVTF3aUxGd2lSR1YyYVdObFJtbHVaMlZ5Y0hKcGJuUmNJanBjSWsxdmVtbHNiR0V2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwTHpVek55NHpOaUFvUzBoVVRVd3NJR3hwYTJVZ1IyVmphMjhwSUVOb2NtOXRaUzh4TkRJdU1DNHdMakFnVTJGbVlYSnBMelV6Tnk0ek5sQkVSaUJXYVdWM1pYSTZRMmh5YjIxbElGQkVSaUJXYVdWM1pYSTZRMmh5YjIxcGRXMGdVRVJHSUZacFpYZGxjanBOYVdOeWIzTnZablFnUldSblpTQlFSRVlnVm1sbGQyVnlPbGRsWWt0cGRDQmlkV2xzZEMxcGJpQlFSRVk2Wlc0dFZWTmNJaXhjSWtSbGRtbGpaVkJzWVhSbWIzSnRYQ0k2WENKWGFXNHpNbHdpTEZ3aVEyeHBaVzUwVkdsdFpYcHZibVZjSWpwY0lpNDFPak13WENKOUxGd2lkWE5sY201aGJXVmNJanBjSWxBNU9UazVNREF4VkZ3aUxGd2lkWE5sY2xCdmIyeEpaRndpT2x3aVhDSXNYQ0owYVcxbGMzUmhiWEJjSWpwY0lqRTNOalEzTnpZeE5qQXdOVEpjSW4waUxDSnphV2R1WVhSMWNtVWlPaUpzZEhodGRYWlFPRTlyYWpWelltUk1UVEJKVGxKbVRsZzJhRWhzTTNKaVZpOXhSRUpaTlc5MFExbzBQU0lzSW5abGNuTnBiMjRpT2lKS1V6SXdNVGN4TVRFMUluMCUzRA==]]></binaryPostContentBase64>
+    <requestContentFileDescription>recorded-requests/req_9b253f0e-3e39-498a-b49e-52ae66562336.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="_csrf"
+        recordRawValue="f95f383e-db05-4bf5-a285-28c95ea48fac"
+        separator="=" value="f95f383e-db05-4bf5-a285-28c95ea48fac" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="username"
+        recordRawValue="P9999001T" separator="=" value="P9999001T" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="password"
+        recordRawValue="${AutoPassword_1}" separator="="
+        value="${AutoPassword_1}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="cognitoAsfData"
+        recordRawValue="eyJwYXlsb2FkIjoie1wiY29udGV4dERhdGFcIjp7XCJVc2VyQWdlbnRcIjpcIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDIuMC4wLjAgU2FmYXJpLzUzNy4zNlwiLFwiRGV2aWNlSWRcIjpcInl3NWNya3ppbnYzajU0aHB3eWwxOjE3NDQ5NjcyMjY4NjNcIixcIkRldmljZUxhbmd1YWdlXCI6XCJlbi1VU1wiLFwiRGV2aWNlRmluZ2VycHJpbnRcIjpcIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDIuMC4wLjAgU2FmYXJpLzUzNy4zNlBERiBWaWV3ZXI6Q2hyb21lIFBERiBWaWV3ZXI6Q2hyb21pdW0gUERGIFZpZXdlcjpNaWNyb3NvZnQgRWRnZSBQREYgVmlld2VyOldlYktpdCBidWlsdC1pbiBQREY6ZW4tVVNcIixcIkRldmljZVBsYXRmb3JtXCI6XCJXaW4zMlwiLFwiQ2xpZW50VGltZXpvbmVcIjpcIi41OjMwXCJ9LFwidXNlcm5hbWVcIjpcIlA5OTk5MDAxVFwiLFwidXNlclBvb2xJZFwiOlwiXCIsXCJ0aW1lc3RhbXBcIjpcIjE3NjQ3NzYxNjAwNTJcIn0iLCJzaWduYXR1cmUiOiJsdHhtdXZQOE9rajVzYmRMTTBJTlJmTlg2aEhsM3JiVi9xREJZNW90Q1o0PSIsInZlcnNpb24iOiJKUzIwMTcxMTE1In0%3D"
+        separator="="
+        value="eyJwYXlsb2FkIjoie1wiY29udGV4dERhdGFcIjp7XCJVc2VyQWdlbnRcIjpcIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDIuMC4wLjAgU2FmYXJpLzUzNy4zNlwiLFwiRGV2aWNlSWRcIjpcInl3NWNya3ppbnYzajU0aHB3eWwxOjE3NDQ5NjcyMjY4NjNcIixcIkRldmljZUxhbmd1YWdlXCI6XCJlbi1VU1wiLFwiRGV2aWNlRmluZ2VycHJpbnRcIjpcIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNDIuMC4wLjAgU2FmYXJpLzUzNy4zNlBERiBWaWV3ZXI6Q2hyb21lIFBERiBWaWV3ZXI6Q2hyb21pdW0gUERGIFZpZXdlcjpNaWNyb3NvZnQgRWRnZSBQREYgVmlld2VyOldlYktpdCBidWlsdC1pbiBQREY6ZW4tVVNcIixcIkRldmljZVBsYXRmb3JtXCI6XCJXaW4zMlwiLFwiQ2xpZW50VGltZXpvbmVcIjpcIi41OjMwXCJ9LFwidXNlcm5hbWVcIjpcIlA5OTk5MDAxVFwiLFwidXNlclBvb2xJZFwiOlwiXCIsXCJ0aW1lc3RhbXBcIjpcIjE3NjQ3NzYxNjAwNTJcIn0iLCJzaWduYXR1cmUiOiJsdHhtdXZQOE9rajVzYmRMTTBJTlJmTlg2aEhsM3JiVi9xREJZNW90Q1o0PSIsInZlcnNpb24iOiJKUzIwMTcxMTE1In0=" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="response_type" recordRawValue="code" separator="="
+        value="code" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="client_id" recordRawValue="5f5ul10vparrk59n518gtm1kc9"
+        separator="=" value="5f5ul10vparrk59n518gtm1kc9" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true" name="state"
+        recordRawValue="eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9"
+        separator="="
+        value="eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true" name="scope"
+        recordRawValue="openid" separator="=" value="openid" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="false"
+        name="redirect_uri"
+        recordRawValue="https://demo-dcp.sla.gov.sg/web/login/response"
+        separator="="
+        value="https://demo-dcp.sla.gov.sg/web/login/response" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://auth.tmsladcp.com/login?response_type=code&amp;client_id=5f5ul10vparrk59n518gtm1kc9&amp;state=eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9&amp;scope=openid&amp;redirect_uri=https://demo-dcp.sla.gov.sg/web/login/response"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="XSRF-TOKEN=f95f383e-db05-4bf5-a285-28c95ea48fac; csrf-state=&quot;&quot;; csrf-state-legacy=&quot;&quot;"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://auth.tmsladcp.com"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="content-type" value="application/x-www-form-urlencoded"/>
+    <header name="cache-control" value="max-age=0"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 302&#xd;
+Content-Length: 0&#xd;
+location: https://demo-dcp.sla.gov.sg/web/login/response?code=1dabbede-51e3-41c2-bc73-15d957224546&amp;state=eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9&#xd;
+date: Wed, 03 Dec 2025 15:35:59 GMT&#xd;
+x-amz-cognito-request-id: a8833794-df33-46ae-844b-d9c2c3c62c57&#xd;
+set-cookie: XSRF-TOKEN=""; Expires=Thu, 01-Jan-1970 00:00:10 GMT; Path=/; Secure; HttpOnly; SameSite=Lax&#xd;
+set-cookie: XSRF-TOKEN=a2fd00c6-379c-4609-bed8-7f00b28ca2ee; Path=/; Secure; HttpOnly; SameSite=Lax&#xd;
+set-cookie: cognito="H4sIAAAAAAAAAAHYACf/v9B8DHejXUwgpv9kJmF7YrSE+kOGGwRBAHNn2+PL6ZX7EIZkgFfJ/9GABcmgIvFKX0Cp4XAKgg97IFvK4fr8hvtr4baLTJhtm4iefogXi8TVvARAtAr8Ao3GBlpXsJQ9z1CcqYrE591UJUheuv89/Qc/EPAb9q6LjfTggxvBQ1A/U6IOg8zVP3P3R5WLkpBcNa6kY4ob7lqxHbS7ztboy4jXf3/lskSwvHaI5XdUq2GAF+KTwEI1VCytDhDhH7E09ghVbczFx+xfQo6HcvXd4A1IkJYLjAza6+n7lNgAAAA=.H4sIAAAAAAAAAAEgAN//ky5z9g+j2uIcebKf9L7BahjJS4dEnde6mLUJaXUhj2DK204vIAAAAA==.3"; Version=1; Domain=auth.tmsladcp.com; Max-Age=3600; Expires=Wed, 03-Dec-2025 16:35:59 GMT; Path=/; Secure; HttpOnly; SameSite=Lax&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+x-content-type-options: nosniff&#xd;
+x-xss-protection: 1; mode=block&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-frame-options: DENY&#xd;
+server: Server&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 f0baf1369e301dc8f36cd909a541181e.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: BLR50-P4&#xd;
+x-amz-cf-id: pdML_JbQT-GNiC7hHl2ej0oWIMB6OR5TYa4a-ih6A6dkwTmyzd0YGQ==&#xd;
+server-timing: cfReqDur;dur=518.524&#xd;
+cf-team: 2b867440e200030b54a1285400000001</responseHeaders>
+    <record-html-infos extractorName="cognitoSignInForm"
+        extractorOccurence="1" extractorRegExp="false" htmlType="2"/>
+</http-action>
+<http-action actionType="2" contentType="text/html"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/web/login/response" path="/web/login/response"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/bbd5324a-95f0-4b8d-93eb-41d6942607ab.zip"
+    recordedResponseCode="200"
+    refererUid="9b253f0e-3e39-498a-b49e-52ae66562336"
+    responseSize="1662" serverUid="demo-dcp.sla.gov.sg"
+    slaProfileEnabled="false" uid="3e05ffa9-8f2a-460c-bd71-8a747a5205a3" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3e05ffa9-8f2a-460c-bd71-8a747a5205a3.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3e05ffa9-8f2a-460c-bd71-8a747a5205a3.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="code"
+        recordRawValue="1dabbede-51e3-41c2-bc73-15d957224546"
+        separator="=" value="1dabbede-51e3-41c2-bc73-15d957224546" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="state"
+        recordRawValue="eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9"
+        separator="="
+        value="eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://auth.tmsladcp.com/"/>
+    <header name="sec-fetch-site" value="cross-site"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="cache-control" value="max-age=0"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: text/html&#xd;
+date: Wed, 03 Dec 2025 15:36:00 GMT&#xd;
+content-encoding: br&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Tue, 02 Dec 2025 13:12:43 GMT&#xd;
+etag: W/"692ee5cb-67e"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: xEJN-OD2xhirzIxKFlzdjqrazJSVec4wWsRcJ2TBVVmekLr3PBEsuA==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=87.266&#xd;
+cf-team: 2b8674435d00030b54a12a8400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

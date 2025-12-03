@@ -1,0 +1,260 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/static/js/9090.d3e3f2d8.chunk.js"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    slaProfileEnabled="false" thinkTime="339"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="0dd34e05-b4c8-43ca-86d0-fc40db466ae6">
+    <embedded-action>d87ae40e-eecb-4cda-92b7-73708d3ef856</embedded-action>
+    <embedded-action>762ecaeb-245b-41e3-bbbe-6ba8e6692aa5</embedded-action>
+    <embedded-action>d09929c2-541c-4d5d-9a03-66738854e041</embedded-action>
+    <embedded-action>320036a5-6c95-41bc-9701-8da614bad7dd</embedded-action>
+    <embedded-action>5771f531-e32f-4789-a6e2-a0ea2635f720</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_0dd34e05-b4c8-43ca-86d0-fc40db466ae6.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/static/js/9090.d3e3f2d8.chunk.js"
+    path="/static/js/9090.d3e3f2d8.chunk.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    recordedResponseCode="200" responseSize="9458"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="d87ae40e-eecb-4cda-92b7-73708d3ef856" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d87ae40e-eecb-4cda-92b7-73708d3ef856</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d87ae40e-eecb-4cda-92b7-73708d3ef856.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Dashboard"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/javascript&#xd;
+date: Wed, 03 Dec 2025 15:36:03 GMT&#xd;
+cache-control: max-age=31536000&#xd;
+cache-control: public&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Tue, 02 Dec 2025 13:12:43 GMT&#xd;
+content-encoding: br&#xd;
+expires: Thu, 03 Dec 2026 15:36:03 GMT&#xd;
+etag: W/"692ee5cb-24f2"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: FGepNh9AWxOd9MgTmF2AZ6HFOaVrHr7IaLgGA20gmmwcCnC2BGNM0Q==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=98.113&#xd;
+cf-team: 2b86744fbf00030b54a137f400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/static/js/7155.53bb5cc8.chunk.js"
+    path="/static/js/7155.53bb5cc8.chunk.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    recordedResponseCode="200" responseSize="138599"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="762ecaeb-245b-41e3-bbbe-6ba8e6692aa5" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_762ecaeb-245b-41e3-bbbe-6ba8e6692aa5</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_762ecaeb-245b-41e3-bbbe-6ba8e6692aa5.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Dashboard"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="accept" value="*/*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/javascript&#xd;
+date: Wed, 03 Dec 2025 15:36:03 GMT&#xd;
+cache-control: max-age=31536000&#xd;
+cache-control: public&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Tue, 02 Dec 2025 13:12:43 GMT&#xd;
+content-encoding: br&#xd;
+expires: Thu, 03 Dec 2026 15:36:03 GMT&#xd;
+etag: W/"692ee5cb-21d67"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: 6O-ed7y3dHVU3M-KG3vaPKDN5G86PTwP7ofhUp5apuEjD_hUpC5QFw==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=91.195&#xd;
+cf-team: 2b8674501a00030b54a1383400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/svg+xml"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/static/media/search%201.f451c1d29589ae155c7c77b4210b271b.svg"
+    path="/static/media/search%201.f451c1d29589ae155c7c77b4210b271b.svg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    recordedResponseCode="200" responseSize="842"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="d09929c2-541c-4d5d-9a03-66738854e041" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d09929c2-541c-4d5d-9a03-66738854e041.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d09929c2-541c-4d5d-9a03-66738854e041.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Dashboard"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: image/svg+xml&#xd;
+content-length: 842&#xd;
+date: Sat, 25 Oct 2025 11:43:16 GMT&#xd;
+accept-ranges: bytes&#xd;
+server: nginx/1.29.2&#xd;
+last-modified: Fri, 24 Oct 2025 11:38:50 GMT&#xd;
+etag: "68fb654a-34a"&#xd;
+expires: Sun, 25 Oct 2026 11:43:16 GMT&#xd;
+cache-control: max-age=31536000&#xd;
+cache-control: public&#xd;
+x-cache: Hit from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: xHzZqIFZij_nrJXgv548RMF4a5t_04dRhAoo1RPC6bmAxFs4cV6cow==&#xd;
+age: 3383567&#xd;
+server-timing: cfReqDur;dur=66.672&#xd;
+cf-team: 2b8674512200030b54a13aa400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/svg+xml"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/static/media/filter-dash.f07ea03394f4c6b0c087bdf8bfcc6eca.svg"
+    path="/static/media/filter-dash.f07ea03394f4c6b0c087bdf8bfcc6eca.svg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    recordedResponseCode="200" responseSize="801"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="320036a5-6c95-41bc-9701-8da614bad7dd" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_320036a5-6c95-41bc-9701-8da614bad7dd.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_320036a5-6c95-41bc-9701-8da614bad7dd.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Dashboard"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: image/svg+xml&#xd;
+content-length: 801&#xd;
+date: Sat, 25 Oct 2025 11:43:16 GMT&#xd;
+accept-ranges: bytes&#xd;
+server: nginx/1.29.2&#xd;
+last-modified: Fri, 24 Oct 2025 11:38:50 GMT&#xd;
+etag: "68fb654a-321"&#xd;
+expires: Sun, 25 Oct 2026 11:43:16 GMT&#xd;
+cache-control: max-age=31536000&#xd;
+cache-control: public&#xd;
+x-cache: Hit from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: rG6G2d_SFI64wMY5S_W96Efl9wbsD7-e2oVIjVDwewIjxr210I_K1g==&#xd;
+age: 3383567&#xd;
+server-timing: cfReqDur;dur=68.425&#xd;
+cf-team: 2b867451a000030b54a13b8400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/svg+xml"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/static/media/dashboard-sort.96661b4a90c0b9c991ef9cba23a03fbd.svg"
+    path="/static/media/dashboard-sort.96661b4a90c0b9c991ef9cba23a03fbd.svg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/0dd34e05-b4c8-43ca-86d0-fc40db466ae6.zip"
+    recordedResponseCode="200" responseSize="676"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="5771f531-e32f-4789-a6e2-a0ea2635f720" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5771f531-e32f-4789-a6e2-a0ea2635f720.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5771f531-e32f-4789-a6e2-a0ea2635f720.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Dashboard"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: image/svg+xml&#xd;
+content-length: 676&#xd;
+date: Sat, 25 Oct 2025 11:43:16 GMT&#xd;
+accept-ranges: bytes&#xd;
+server: nginx/1.29.2&#xd;
+last-modified: Fri, 24 Oct 2025 11:38:50 GMT&#xd;
+etag: "68fb654a-2a4"&#xd;
+expires: Sun, 25 Oct 2026 11:43:16 GMT&#xd;
+cache-control: max-age=31536000&#xd;
+cache-control: public&#xd;
+x-cache: Hit from cloudfront&#xd;
+via: 1.1 8314bb32567552f3cd42b12004a9ea76.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: iLbKbnTYushdjjQk7hgcvSVZyU9eXx8efmw0VCf-sG-IKDna7blaIg==&#xd;
+age: 3383567&#xd;
+server-timing: cfReqDur;dur=67.799&#xd;
+cf-team: 2b867451a000030b54a13b6400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

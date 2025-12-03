@@ -1,0 +1,16 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Login" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="630df181-f44a-4704-a6c1-ecb6ded5988b" weightsEnabled="false">
+    <weighted-embedded-action uid="bbd5324a-95f0-4b8d-93eb-41d6942607ab"/>
+    <weighted-embedded-action uid="2afbb7d2-830c-418a-8e10-28eb15253600"/>
+    <weighted-embedded-action uid="77026fca-7c39-4d5c-a5fa-234409277832"/>
+    <weighted-embedded-action uid="2bbf216c-59ca-4833-a2eb-095c759359e3"/>
+    <weighted-embedded-action uid="0dd34e05-b4c8-43ca-86d0-fc40db466ae6"/>
+    <weighted-embedded-action uid="4ae7eced-6770-4840-88ae-351bacf2a11e"/>
+    <weighted-embedded-action uid="666e924e-bfff-436c-949e-ad6a95184fa6"/>
+    <weighted-embedded-action uid="ecaf6129-37f3-4c7e-82bb-fe26aa88f079"/>
+    <weighted-embedded-action uid="ea52fe1f-354d-4f4a-854f-dbf7909967f2"/>
+    <weighted-embedded-action uid="d9fb66e0-2065-49ac-9a7d-cd0d489676db"/>
+    <weighted-embedded-action uid="cf3e4402-2b32-49f2-a7f0-182d7780a359"/>
+</basic-logical-action-container>

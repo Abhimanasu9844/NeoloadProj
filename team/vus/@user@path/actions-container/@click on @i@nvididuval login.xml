@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Click on INvididuval login" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="fafa1e99-030a-4d84-972f-bb2a1ea26462" weightsEnabled="false">
+    <weighted-embedded-action uid="4f280180-1331-4ff4-8bfe-fdec24b840e9"/>
+    <weighted-embedded-action uid="65a7aa62-810c-4497-916d-f84e185e430d"/>
+</basic-logical-action-container>
