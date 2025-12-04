@@ -13,6 +13,7 @@
         <description>Elements repeated until the Virtual User stops.</description>
         <weighted-embedded-action uid="b3fec7d9-5f2e-43c0-81aa-5fc952e5eae0"/>
         <weighted-embedded-action uid="fafa1e99-030a-4d84-972f-bb2a1ea26462"/>
+        <weighted-embedded-action uid="b9942481-0b4c-4e3f-b82e-1b1e289d13ee"/>
         <weighted-embedded-action uid="630df181-f44a-4704-a6c1-ecb6ded5988b"/>
     </actions-container>
     <end-container element-number="1" execution-type="0" pacingEnd="0"

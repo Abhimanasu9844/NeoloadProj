@@ -2,12 +2,12 @@
     forceEncodingForDynamicResources="false"
     name="/ALL/20240128044634/assets/images/image.jpg"
     playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/fdee233f-ef76-4a28-845e-91c197602228.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/ba5380dc-b36d-4599-a230-639bc525e40e.zip"
     slaProfileEnabled="false" thinkTime="5387"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="fdee233f-ef76-4a28-845e-91c197602228">
-    <embedded-action>b2b9fb75-5dc3-47d8-bbc3-3d6bb6ae49c3</embedded-action>
-    <screenshotFileDescription>recorded-screenshots/sc_fdee233f-ef76-4a28-845e-91c197602228.jpg</screenshotFileDescription>
+    thinkTimeRangeStart="" uid="ba5380dc-b36d-4599-a230-639bc525e40e">
+    <embedded-action>7d2bc5b4-2c45-4d9d-95e5-8b877eaded0a</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_ba5380dc-b36d-4599-a230-639bc525e40e.jpg</screenshotFileDescription>
 </http-page>
 <http-action actionType="1" contentType="image/jpeg"
     extractorInjectPathPolicy="2" extractorPathPolicy="1"
@@ -16,11 +16,11 @@
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/ALL/20240128044634/assets/images/image.jpg"
     path="/ALL/20240128044634/assets/images/image.jpg" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/fdee233f-ef76-4a28-845e-91c197602228.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/ba5380dc-b36d-4599-a230-639bc525e40e.zip"
     recordedResponseCode="200" responseSize="0"
     serverUid="auth.tmsladcp.com" slaProfileEnabled="false"
-    uid="b2b9fb75-5dc3-47d8-bbc3-3d6bb6ae49c3" useKeepAlive="false">
-    <requestContentFileDescription>recorded-requests/req_b2b9fb75-5dc3-47d8-bbc3-3d6bb6ae49c3.txt</requestContentFileDescription>
+    uid="7d2bc5b4-2c45-4d9d-95e5-8b877eaded0a" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_7d2bc5b4-2c45-4d9d-95e5-8b877eaded0a.txt</requestContentFileDescription>
     <header name="sec-fetch-mode" value="no-cors"/>
     <header name="referer" value="https://auth.tmsladcp.com/login?response_type=code&amp;client_id=5f5ul10vparrk59n518gtm1kc9&amp;state=eyJpZGVudGl0eVByb3ZpZGVyIjoiQ09HTklUTyIsImlzTG9jYWwiOiJmYWxzZSJ9&amp;scope=openid&amp;redirect_uri=https://demo-dcp.sla.gov.sg/web/login/response"/>
     <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
