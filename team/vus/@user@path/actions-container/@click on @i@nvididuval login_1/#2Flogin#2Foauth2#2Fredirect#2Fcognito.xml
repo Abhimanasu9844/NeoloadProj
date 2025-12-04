@@ -2,14 +2,14 @@
     forceEncodingForDynamicResources="false"
     name="/login/oauth2/redirect/cognito"
     playRequestsSequentially="false"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/69f27aa9-4f6b-4a6e-8b27-bc9929575d2f.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/4d504c40-1b53-4c61-8c40-6beae0ad5bd3.zip"
     slaProfileEnabled="false" thinkTime="0"
     thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
-    thinkTimeRangeStart="" uid="69f27aa9-4f6b-4a6e-8b27-bc9929575d2f">
-    <embedded-action>aa34d838-b67a-4e8b-895e-33b172101ee6</embedded-action>
-    <embedded-action>f893e89c-0099-4b81-ae3f-1e65694d54e4</embedded-action>
-    <embedded-action>d268c732-2e78-47ef-9b26-dc171c473340</embedded-action>
-    <screenshotFileDescription>recorded-screenshots/sc_69f27aa9-4f6b-4a6e-8b27-bc9929575d2f.jpg</screenshotFileDescription>
+    thinkTimeRangeStart="" uid="4d504c40-1b53-4c61-8c40-6beae0ad5bd3">
+    <embedded-action>95a68b69-7655-486f-8b62-7f16adb605bf</embedded-action>
+    <embedded-action>d89d5185-4b06-49cb-b729-a0ceafdc6778</embedded-action>
+    <embedded-action>5bc76f26-5ccb-458d-8ba2-985c0d7ebdf2</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_4d504c40-1b53-4c61-8c40-6beae0ad5bd3.jpg</screenshotFileDescription>
 </http-page>
 <http-action actionType="1" extractorInjectPathPolicy="2"
     extractorPathPolicy="1" followRedirects="false"
@@ -17,11 +17,11 @@
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/login/oauth2/redirect/cognito"
     path="/login/oauth2/redirect/cognito" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/69f27aa9-4f6b-4a6e-8b27-bc9929575d2f.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/4d504c40-1b53-4c61-8c40-6beae0ad5bd3.zip"
     recordedResponseCode="302" responseSize="0"
     serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
-    uid="aa34d838-b67a-4e8b-895e-33b172101ee6" useKeepAlive="false">
-    <requestContentFileDescription>recorded-requests/req_aa34d838-b67a-4e8b-895e-33b172101ee6.txt</requestContentFileDescription>
+    uid="95a68b69-7655-486f-8b62-7f16adb605bf" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_95a68b69-7655-486f-8b62-7f16adb605bf.txt</requestContentFileDescription>
     <header name="sec-fetch-mode" value="navigate"/>
     <header name="referer" value="https://demo-dcp.sla.gov.sg/"/>
     <header name="sec-fetch-site" value="same-origin"/>
@@ -67,12 +67,12 @@ cf-team: 2b86741fd100030b54a1157400000001</responseHeaders>
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/oauth2/authorize" path="/oauth2/authorize"
     postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/69f27aa9-4f6b-4a6e-8b27-bc9929575d2f.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/4d504c40-1b53-4c61-8c40-6beae0ad5bd3.zip"
     recordedResponseCode="302"
-    refererUid="aa34d838-b67a-4e8b-895e-33b172101ee6" responseSize="0"
+    refererUid="95a68b69-7655-486f-8b62-7f16adb605bf" responseSize="0"
     serverUid="auth.tmsladcp.com" slaProfileEnabled="false"
-    uid="f893e89c-0099-4b81-ae3f-1e65694d54e4" useKeepAlive="false">
-    <requestContentFileDescription>recorded-requests/req_f893e89c-0099-4b81-ae3f-1e65694d54e4.txt</requestContentFileDescription>
+    uid="d89d5185-4b06-49cb-b729-a0ceafdc6778" useKeepAlive="false">
+    <requestContentFileDescription>recorded-requests/req_d89d5185-4b06-49cb-b729-a0ceafdc6778.txt</requestContentFileDescription>
     <parameter encodeName="true" encodeValue="true" name="response_type"
         recordRawValue="code" separator="=" value="code" valueMode="USE_VALUE"/>
     <parameter encodeName="true" encodeValue="true" name="client_id"
@@ -131,13 +131,13 @@ cf-team: 2b8674207b00030b54a115b400000001</responseHeaders>
     linkExtractorSeveralMatchOccurrence="1"
     linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
     method="GET" name="/login" path="/login" postType="6"
-    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/69f27aa9-4f6b-4a6e-8b27-bc9929575d2f.zip"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/4d504c40-1b53-4c61-8c40-6beae0ad5bd3.zip"
     recordedResponseCode="200"
-    refererUid="f893e89c-0099-4b81-ae3f-1e65694d54e4"
+    refererUid="d89d5185-4b06-49cb-b729-a0ceafdc6778"
     responseSize="8726" serverUid="auth.tmsladcp.com"
-    slaProfileEnabled="false" uid="d268c732-2e78-47ef-9b26-dc171c473340" useKeepAlive="false">
-    <responsePageFileDescription>recorded-responses/res_d268c732-2e78-47ef-9b26-dc171c473340.html</responsePageFileDescription>
-    <requestContentFileDescription>recorded-requests/req_d268c732-2e78-47ef-9b26-dc171c473340.txt</requestContentFileDescription>
+    slaProfileEnabled="false" uid="5bc76f26-5ccb-458d-8ba2-985c0d7ebdf2" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5bc76f26-5ccb-458d-8ba2-985c0d7ebdf2.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5bc76f26-5ccb-458d-8ba2-985c0d7ebdf2.txt</requestContentFileDescription>
     <parameter encodeName="true" encodeValue="true" name="response_type"
         recordRawValue="code" separator="=" value="code" valueMode="USE_VALUE"/>
     <parameter encodeName="true" encodeValue="true" name="client_id"
