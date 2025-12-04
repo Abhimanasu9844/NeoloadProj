@@ -1,0 +1,18 @@
+<try-action catch-assertions="false" catch-errors="true" name="try_5" uid="dc9de91e-46e7-47e4-ba35-3bcb17a0f128">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="1f16c906-0d09-44b4-be9c-929ec74e16f2"/>
+        <weighted-embedded-action uid="5977d907-3f4c-4c6a-9756-d987c0b49fda"/>
+        <weighted-embedded-action uid="9f5afe1c-f6b5-467b-ae17-bf2ae9ef74ac"/>
+        <weighted-embedded-action uid="bce0acda-8da2-4f08-b327-6ca1dbfa5cdf"/>
+        <weighted-embedded-action uid="c0b4e2bb-d2a9-4a92-add2-1f30c9316db3"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+        <weighted-embedded-action uid="7ea402c5-d898-47f9-b5da-4c45c73edf0d"/>
+    </catch-container>
+</try-action>

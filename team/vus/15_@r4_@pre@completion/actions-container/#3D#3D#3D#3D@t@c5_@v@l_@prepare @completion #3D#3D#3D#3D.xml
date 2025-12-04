@@ -1,0 +1,5 @@
+<delay-action duration="0" isThinkTime="true"
+    name="====TC5_VL_Prepare Completion ===="
+    timeMode="MODE_RANGE_THINK_TIME"
+    timeRangeEnd="${ThinkTime.N_Max_ThinkTime}"
+    timeRangeStart="${ThinkTime.N_Min_ThinkTime}" uid="1bdda1b0-ea6b-4eb1-a812-3e2f884fc6f3"/>

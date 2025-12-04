@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC2_PL Accept Invite_06_Click on Respond To Invite"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="ef38db10-aebc-41c6-8fd9-b903f4537b65" weightsEnabled="false">
+    <weighted-embedded-action uid="6cc062bb-8cd8-45a7-9a41-7dd3576a2eb3"/>
+    <weighted-embedded-action uid="b0276f95-77ac-419f-acf9-1492d996e96b"/>
+    <weighted-embedded-action uid="796ca21a-2c87-4b13-8f95-6394c5cfbd1c"/>
+    <weighted-embedded-action uid="3b356287-c03c-483d-8740-6834ace7ac3f"/>
+</basic-logical-action-container>

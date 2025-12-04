@@ -1,0 +1,10 @@
+<variable-file delimiters="," filename="variables/16_ManageParties.txt" name="ManageParties" offset="1" order="1" policy="5" range="4" uid="6f7586e8-d12f-417d-adcf-15ee6ddb4f2b" useFirstLine="true" whenOutOfValues="STOP_TEST">
+<column name="Lawfirm" number="7"/>
+<column name="Level" number="2"/>
+<column name="Postalcode" number="1"/>
+<column name="Purchasers" number="6"/>
+<column name="Unit" number="3"/>
+<column name="V_Lawyer" number="0"/>
+<column name="V_Name" number="5"/>
+<column name="Vendor" number="4"/>
+</variable-file>

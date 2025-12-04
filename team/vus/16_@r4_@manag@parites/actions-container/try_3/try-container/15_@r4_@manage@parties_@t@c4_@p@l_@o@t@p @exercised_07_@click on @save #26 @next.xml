@@ -1,0 +1,14 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC4_PL_OTP Exercised_07_Click on Save &amp; Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="31b406f5-9d3a-4782-a223-50928056987d" weightsEnabled="false">
+    <weighted-embedded-action uid="c753c665-3246-4bd9-a27c-0bf73cbd8593"/>
+    <weighted-embedded-action uid="2974d7a5-9682-4893-bac0-1b5ce77df684"/>
+    <weighted-embedded-action uid="c3d949ba-434d-40a5-ab99-8b2aa0ea7b02"/>
+    <weighted-embedded-action uid="b15063a5-3224-4811-82b0-27aef90ce67a"/>
+    <weighted-embedded-action uid="be463dba-2131-487e-a3e4-1765b641a81f"/>
+    <weighted-embedded-action uid="a3cd16d9-6d77-455c-b689-1be9286bdd19"/>
+    <weighted-embedded-action uid="a8ef22c8-3b2e-447c-a6f9-627952328624"/>
+    <weighted-embedded-action uid="70699fd9-2083-486a-b69d-01a7814ebf1d"/>
+</basic-logical-action-container>

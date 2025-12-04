@@ -1,0 +1,11 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC1_VL_Submit application_17_Submit"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="19d0f821-5d5f-41bd-9a45-8923b4def11b" weightsEnabled="false">
+    <weighted-embedded-action uid="423ebff0-bcf3-4d9d-ab76-3f775ea7dc58"/>
+    <weighted-embedded-action uid="39a02c39-6b7c-4fe4-850c-d99947a75fe2"/>
+    <weighted-embedded-action uid="f40de2cd-7f0b-4bc4-9cff-2d6a2e5fe42c"/>
+    <weighted-embedded-action uid="73d51f21-fbfb-442f-834a-9e22e84f2b87"/>
+    <weighted-embedded-action uid="e9683abf-3097-4728-ad04-6a104a4d315f"/>
+</basic-logical-action-container>

@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_Bridging Loan_TC6_PL_01_Click on Bridging loan"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="c7691997-37b4-4dd4-908f-f4369a21c610" weightsEnabled="false">
+    <weighted-embedded-action uid="b4b42444-cda7-47f4-8954-6960d1fb1356"/>
+    <weighted-embedded-action uid="5d84b5ca-5c0e-4a43-a9e1-c929e122a940"/>
+</basic-logical-action-container>

@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC2_PL Accept Invite_01_Launch"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="398f0bcc-7c71-4c4c-bfd1-bec9433fb8f2" weightsEnabled="false">
+    <weighted-embedded-action uid="d57ef54d-e844-4a72-8cae-2cbaa3845865"/>
+    <weighted-embedded-action uid="1a536bcd-9021-4993-8aa3-f203e86e898e"/>
+</basic-logical-action-container>

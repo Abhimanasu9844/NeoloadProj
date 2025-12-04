@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_07_Select Signed Outside DCP"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="13844ce9-f3ef-4999-ad2f-3c7586734c0d" weightsEnabled="false">
+    <weighted-embedded-action uid="825fd365-675c-4646-b1c0-d76f0fdfa41c"/>
+    <weighted-embedded-action uid="c66b2ce3-6a83-4541-9705-a4ecf6db3dbb"/>
+</basic-logical-action-container>

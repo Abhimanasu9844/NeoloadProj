@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_12_Add Purchaser"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="7fc763e8-6e34-4d77-9cd8-7900c9ee36f3" weightsEnabled="false">
+    <weighted-embedded-action uid="f6abd987-1518-4367-b40b-c291ff4a09fb"/>
+</basic-logical-action-container>

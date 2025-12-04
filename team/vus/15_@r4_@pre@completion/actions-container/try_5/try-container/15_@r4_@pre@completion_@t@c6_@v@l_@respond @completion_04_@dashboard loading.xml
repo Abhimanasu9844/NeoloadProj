@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC6_VL_Respond Completion_04_Dashboard loading"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="1f16c906-0d09-44b4-be9c-929ec74e16f2" weightsEnabled="false">
+    <weighted-embedded-action uid="7094cd36-5a9d-4804-a4eb-7259e0cb7e3e"/>
+    <weighted-embedded-action uid="c72694b9-e6ab-4632-84de-20b80d2391d4"/>
+    <weighted-embedded-action uid="38c05ffd-c45c-4fb8-9b8c-074f09d84253"/>
+    <weighted-embedded-action uid="f582b87b-e96f-481c-a0c1-aaaed5864c4c"/>
+    <weighted-embedded-action uid="13d3759d-45e9-451e-b63e-a00d4c760bce"/>
+    <weighted-embedded-action uid="2f3e3fee-d2a0-4b75-a66c-391029be9afd"/>
+</basic-logical-action-container>

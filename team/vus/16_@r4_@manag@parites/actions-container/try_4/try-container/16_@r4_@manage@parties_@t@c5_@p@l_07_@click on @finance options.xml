@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_07_Click on Finance options"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="d9a427bb-5ad8-43cd-b45a-fd02c4401d03" weightsEnabled="false">
+    <weighted-embedded-action uid="9263fcf2-4c0e-47b6-92e0-721954624ebb"/>
+    <weighted-embedded-action uid="6b6b8803-d343-469f-ab94-a2994e3bc724"/>
+    <weighted-embedded-action uid="e0ad0dfb-2c4d-4064-85c8-9ce68fc9cd8b"/>
+    <weighted-embedded-action uid="d0138818-4be5-4b62-90c6-e2b71ddf23f0"/>
+    <weighted-embedded-action uid="4928406f-6e56-4f68-96d2-c7268cfd190f"/>
+    <weighted-embedded-action uid="7dcc79f5-ec1c-46fc-9f14-693ab7d6ceaa"/>
+</basic-logical-action-container>

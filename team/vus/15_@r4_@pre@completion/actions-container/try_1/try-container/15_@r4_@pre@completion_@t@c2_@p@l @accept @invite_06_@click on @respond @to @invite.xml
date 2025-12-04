@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC2_PL Accept Invite_06_Click on Respond To Invite"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="bae53e97-7294-4599-a278-0d0b8dd3c969" weightsEnabled="false">
+    <weighted-embedded-action uid="68887dee-3bde-4552-a167-498ee7fd1b03"/>
+    <weighted-embedded-action uid="09fd06bb-f87e-485e-ab0b-d663219a88a3"/>
+    <weighted-embedded-action uid="27214c1b-c064-48c7-a1a0-7d8cc0f66409"/>
+</basic-logical-action-container>

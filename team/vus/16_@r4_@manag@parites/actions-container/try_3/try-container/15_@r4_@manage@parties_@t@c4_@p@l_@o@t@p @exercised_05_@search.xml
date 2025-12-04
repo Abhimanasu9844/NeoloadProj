@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC4_PL_OTP Exercised_05_Search"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="4b2b9dcf-3009-412c-9c0d-8421af90015b" weightsEnabled="false">
+    <weighted-embedded-action uid="d95841d4-431f-438d-868f-5f24ee366d5f"/>
+    <weighted-embedded-action uid="cdeac428-b848-46a2-9706-dcaddde685b1"/>
+</basic-logical-action-container>

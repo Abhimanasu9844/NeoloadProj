@@ -1,0 +1,19 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC7_PL_Prepare PL Statement_06_Prepare Purchaser Statement"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="026eb75d-e815-44b4-ba08-cad262861aea" weightsEnabled="false">
+    <weighted-embedded-action uid="4ffdaef6-60ee-4d5a-96cd-894cd5fa00e0"/>
+    <weighted-embedded-action uid="2fb2f7bb-01aa-4d00-9071-0155c38a7916"/>
+    <weighted-embedded-action uid="0b9b08bb-6ae5-48ba-b2e1-e6328dbd54f1"/>
+    <weighted-embedded-action uid="675b3420-ed3c-426e-bc27-88fbc943e715"/>
+    <weighted-embedded-action uid="bde1b68a-4ad9-4c20-a2f8-13cd094572c8"/>
+    <weighted-embedded-action uid="9b3d3909-49ac-40aa-aef4-cc424be36e8d"/>
+    <weighted-embedded-action uid="8db7b31c-0c1d-4ee8-95e4-4fe00bc81c8b"/>
+    <weighted-embedded-action uid="4876fc4a-4c2e-4cd8-948d-652501ac7e8c"/>
+    <weighted-embedded-action uid="f61a8a67-d2a2-4cac-84b5-4ef41b2aab0c"/>
+    <weighted-embedded-action uid="95267916-eb28-4ff9-9d67-217f61c00945"/>
+    <weighted-embedded-action uid="df99fb95-bf2c-4f27-add5-75012087be81"/>
+    <weighted-embedded-action uid="63ffcb4f-a8ed-4c56-83c8-751022c53640"/>
+    <weighted-embedded-action uid="77df4dc7-22a1-44b6-aee5-56304e8c391a"/>
+</basic-logical-action-container>

@@ -1,0 +1,60 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/24402bbb-497f-4da9-bd81-427839154456.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="24402bbb-497f-4da9-bd81-427839154456">
+    <embedded-action>168413d8-e82c-4435-9846-9347beb1e354</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_c1bc6867-9ec8-43ec-a7f6-8fb3aa9c3e82.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/" path="/" postType="6"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/24402bbb-497f-4da9-bd81-427839154456.zip"
+    recordedResponseCode="200" responseSize="1662"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="168413d8-e82c-4435-9846-9347beb1e354" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_742f3b8c-bcba-4fd7-b18e-9dd44f91eddc.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_742f3b8c-bcba-4fd7-b18e-9dd44f91eddc.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="none"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: text/html&#xd;
+date: Wed, 05 Nov 2025 07:39:28 GMT&#xd;
+content-encoding: br&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Thu, 30 Oct 2025 12:12:15 GMT&#xd;
+etag: W/"6903561f-67e"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 5f9eca41d3ce3141b90604391dc22686.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: BLR50-P3&#xd;
+x-amz-cf-id: Sf835d1td4CHBbrVJlbhzfLuHCeeiM6nQA9kXF_eCLAjG5-_yS7zCw==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com sst-s3-sla-inlis-uatezapp-inlis01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=359.919&#xd;
+cf-team: 2af48dec9400033cf430b96400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

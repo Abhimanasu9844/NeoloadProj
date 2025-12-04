@@ -1,0 +1,29 @@
+<try-action catch-assertions="false" catch-errors="true" name="try_4" uid="5b6292cc-fbdb-4329-b0ac-d30e60cf0e09">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="f5cd1fb0-a6bd-437e-8684-c210979818c4"/>
+        <weighted-embedded-action uid="d3e30fe0-1d28-454d-9ffc-a8ee7e4a03b4"/>
+        <weighted-embedded-action uid="b63309cc-2dd7-484c-aad7-d227ee2596b8"/>
+        <weighted-embedded-action uid="d9a427bb-5ad8-43cd-b45a-fd02c4401d03"/>
+        <weighted-embedded-action uid="ef74489d-d04f-4c24-a710-8f68c6bad2c2"/>
+        <weighted-embedded-action uid="29956837-b769-44b8-9314-f0534080e4c7"/>
+        <weighted-embedded-action uid="acf176e2-6862-4711-89e6-87aa514d9a1f"/>
+        <weighted-embedded-action uid="4fc47c25-99f8-4491-98e4-a3994760933e"/>
+        <weighted-embedded-action uid="3c579e47-e8f5-4797-84ac-cb30608d58d1"/>
+        <weighted-embedded-action uid="c7691997-37b4-4dd4-908f-f4369a21c610"/>
+        <weighted-embedded-action uid="33645089-7f8f-4eb9-9046-dbc16fd34414"/>
+        <weighted-embedded-action uid="912e818a-69d7-4a46-8b86-794f3a146a6e"/>
+        <weighted-embedded-action uid="9a2f530d-0d71-409e-affe-6d86766032f6"/>
+        <weighted-embedded-action uid="dfe23552-facd-465a-8f01-f7b04fc0c63b"/>
+        <weighted-embedded-action uid="bfdc2f62-f5eb-4288-b3be-4e7e95f636b2"/>
+        <weighted-embedded-action uid="aa1c666d-f1a0-4681-a9ed-3da8879fbf9b"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+        <weighted-embedded-action uid="2bc19630-60e7-4b3e-b5b3-58db9f639032"/>
+    </catch-container>
+</try-action>

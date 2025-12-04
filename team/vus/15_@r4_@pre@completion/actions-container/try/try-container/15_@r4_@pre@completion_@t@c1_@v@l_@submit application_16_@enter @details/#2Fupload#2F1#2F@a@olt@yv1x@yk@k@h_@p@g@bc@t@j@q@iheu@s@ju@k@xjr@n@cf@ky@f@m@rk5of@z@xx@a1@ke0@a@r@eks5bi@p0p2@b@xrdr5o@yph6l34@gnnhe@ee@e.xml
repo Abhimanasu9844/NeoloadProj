@@ -1,0 +1,43 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/upload/1/AOltYv1xYkKH_PGBcTJQIheuSJuKXjrNCfKyFMRk5ofZXxA1Ke0AREks5biP0p2BXrdr5oYph6l34GnnheEeE"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/b00136c7-5772-4fdd-b4ad-833a3f8c3dd3.zip"
+    slaProfileEnabled="false" thinkTime="32770"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="b00136c7-5772-4fdd-b4ad-833a3f8c3dd3">
+    <embedded-action>90e313f3-3909-4604-9116-8ba5725e82ba</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_bd2eee29-f6ad-4c2c-b0c7-6380c70a9abb.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="OPTIONS"
+    name="/upload/1/AOltYv1xYkKH_PGBcTJQIheuSJuKXjrNCfKyFMRk5ofZXxA1Ke0AREks5biP0p2BXrdr5oYph6l34GnnheEeExs60E7SB7nA5GoPbq1V7--1_BEx7y2D8aRuz92ITl6RvCdU4HyN5LPSOqM9GicQPhpv784JszTf7R_4zl2SQf1buFHMEQvnE8iMmzRFSMjzTGyDIQEHlk39LyOsVkhR0S8N3rZOeLPnfMCVCoXW"
+    path="/upload/1/AOltYv1xYkKH_PGBcTJQIheuSJuKXjrNCfKyFMRk5ofZXxA1Ke0AREks5biP0p2BXrdr5oYph6l34GnnheEeExs60E7SB7nA5GoPbq1V7--1_BEx7y2D8aRuz92ITl6RvCdU4HyN5LPSOqM9GicQPhpv784JszTf7R_4zl2SQf1buFHMEQvnE8iMmzRFSMjzTGyDIQEHlk39LyOsVkhR0S8N3rZOeLPnfMCVCoXW"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/b00136c7-5772-4fdd-b4ad-833a3f8c3dd3.zip"
+    recordedResponseCode="404" responseSize="1802"
+    serverUid="b1.nel.goog" slaProfileEnabled="false"
+    uid="90e313f3-3909-4604-9116-8ba5725e82ba" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_44b9b153-2438-4bbe-88d1-3dfd83bc46e0.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_44b9b153-2438-4bbe-88d1-3dfd83bc46e0.txt</requestContentFileDescription>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://beacons.gcp.gvt2.com"/>
+    <header name="access-control-request-headers" value="content-type"/>
+    <header name="priority" value="u=4, i"/>
+    <header name="access-control-request-method" value="POST"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 404&#xd;
+content-type: text/html; charset=UTF-8&#xd;
+referrer-policy: no-referrer&#xd;
+content-length: 1802&#xd;
+date: Wed, 05 Nov 2025 07:45:58 GMT&#xd;
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000&#xd;
+server-timing: cfReqDur;dur=1444.569&#xd;
+cf-team: 2af493dcf800033cf434e62400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

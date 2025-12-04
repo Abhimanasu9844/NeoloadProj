@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC1_VL_Submit application_10_Add Vendor"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="6ef01f9c-a367-4bf5-bade-5509f035b55d" weightsEnabled="false">
+    <weighted-embedded-action uid="027df582-754e-4cbc-a7c7-1a33b56378fc"/>
+</basic-logical-action-container>

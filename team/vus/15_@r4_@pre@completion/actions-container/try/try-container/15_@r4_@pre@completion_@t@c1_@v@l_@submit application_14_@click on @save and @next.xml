@@ -1,0 +1,15 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_14_Click on Save and Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="7bb6463f-f6e9-4944-b6f2-07c2f864ab66" weightsEnabled="false">
+    <weighted-embedded-action uid="cd3660f2-5270-4852-9498-f56ba5c8cb9c"/>
+    <weighted-embedded-action uid="7c7925b9-8d60-442a-979e-a9d07b5aa002"/>
+    <weighted-embedded-action uid="d6f3a3b9-f259-42d7-a7b6-857f979f6567"/>
+    <weighted-embedded-action uid="f178e9f5-c9e9-4497-8058-b9f179c7fea9"/>
+    <weighted-embedded-action uid="5653268e-18e6-479c-8a68-64a16ba932ba"/>
+    <weighted-embedded-action uid="9e3e412f-058a-4137-96d7-4e520477851e"/>
+    <weighted-embedded-action uid="5926cb46-f60a-49ab-ab40-e05e92c8c0bf"/>
+    <weighted-embedded-action uid="6884b445-052e-4fd3-9632-fd6f5aa41d27"/>
+    <weighted-embedded-action uid="c3dfe2c7-9904-4b3d-8c39-83b3daed4c58"/>
+</basic-logical-action-container>

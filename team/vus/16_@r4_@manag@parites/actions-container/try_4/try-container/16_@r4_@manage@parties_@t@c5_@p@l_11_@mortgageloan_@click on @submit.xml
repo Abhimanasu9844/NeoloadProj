@@ -1,0 +1,16 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_11_Mortgageloan_Click on Submit"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="4fc47c25-99f8-4491-98e4-a3994760933e" weightsEnabled="false">
+    <weighted-embedded-action uid="918304b6-75e4-463e-ac26-2998e795ea9a"/>
+    <weighted-embedded-action uid="9b767df1-7445-4cda-a64f-a361e644a8dc"/>
+    <weighted-embedded-action uid="b09dba43-b457-4cde-a6f5-cb0984d47571"/>
+    <weighted-embedded-action uid="353d1b95-dc16-4c79-9367-7412757c4683"/>
+    <weighted-embedded-action uid="0a419fc5-aa91-4ff8-bd1b-0a737aa902ba"/>
+    <weighted-embedded-action uid="93dfd9d0-2ac7-4589-a760-5af67b956aab"/>
+    <weighted-embedded-action uid="8ee10e97-f329-4b28-a295-99cb6deb02d7"/>
+    <weighted-embedded-action uid="44114494-8228-4d1f-b75f-fe0c8649702e"/>
+    <weighted-embedded-action uid="97fdfb44-9834-423e-9628-cffe4da708ac"/>
+    <weighted-embedded-action uid="9bb4e2ab-a343-44d1-bca2-06c4f7f7ab23"/>
+</basic-logical-action-container>

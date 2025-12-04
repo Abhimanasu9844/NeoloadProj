@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_Bridging Loan_TC6_PL_02_Bridging loan_Upload Details"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="33645089-7f8f-4eb9-9046-dbc16fd34414" weightsEnabled="false">
+    <weighted-embedded-action uid="de07c30b-9405-46ed-b5c3-04b302cb632b"/>
+    <weighted-embedded-action uid="251e67f5-ad23-4928-a8b1-2151df4e08d2"/>
+    <weighted-embedded-action uid="5a34352c-537e-49de-aa1f-926cfe707b42"/>
+    <weighted-embedded-action uid="98e02c67-a100-4e88-ab35-aff1432e7507"/>
+    <weighted-embedded-action uid="c4b05485-3c6b-42d2-96df-6836e4e6112b"/>
+    <weighted-embedded-action uid="a8042f16-e8cb-43eb-b962-d5cc3bff7903"/>
+</basic-logical-action-container>

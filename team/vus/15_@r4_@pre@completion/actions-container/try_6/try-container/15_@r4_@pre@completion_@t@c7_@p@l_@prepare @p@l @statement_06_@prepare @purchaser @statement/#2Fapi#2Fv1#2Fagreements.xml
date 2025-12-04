@@ -1,0 +1,87 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/api/v1/agreements"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/675b3420-ed3c-426e-bc27-88fbc943e715.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="675b3420-ed3c-426e-bc27-88fbc943e715">
+    <embedded-action>dbec374f-1b41-468f-8fa6-db42f2ee9695</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_8c06b1d8-5cac-40d5-86d8-4cb56d35b20d.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/api/v1/agreements" path="/api/v1/agreements"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/675b3420-ed3c-426e-bc27-88fbc943e715.zip"
+    recordedResponseCode="200" responseSize="1743"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="dbec374f-1b41-468f-8fa6-db42f2ee9695" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_4a1d6c12-d7ad-4a63-877e-f8a90110d5b5</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_4a1d6c12-d7ad-4a63-877e-f8a90110d5b5.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;," extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_updatedby"
+        refererUid="dbec374f-1b41-468f-8fa6-db42f2ee9695"
+        regExp="updatedBy&quot;:&quot;(.*?)&quot;," regExpAdv=""
+        setDefaultValue="true" startsWithSimple="updatedBy&quot;:&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="85a8659e-c081-4443-b170-d530fce0c2bf" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;," extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_AggrementID"
+        refererUid="c226b493-61f9-48e8-ac56-511fc30f4c6d"
+        regExp="agreementId&quot;:&quot;(.*?)&quot;," regExpAdv=""
+        setDefaultValue="true"
+        startsWithSimple="agreementId&quot;:&quot;" template="$1$"
+        templateAdv="$1$" uid="065b674f-0fb3-4f83-83a8-4a4852b1dcb2" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="false" name="search"
+        recordRawValue="transactionId:019a5322-cc91-7249-8a25-465b0ff700d6"
+        separator="=" value="transactionId:${C_Transactionid7}" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="authorization" value="Bearer ${C_token7}"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/PurchaserStatementPrepare"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/json&#xd;
+date: Wed, 05 Nov 2025 11:48:17 GMT&#xd;
+x-frame-options: DENY&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-dev-tm-fss-landing-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data: api.qrserver.com&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+x-content-type-options: nosniff&#xd;
+x-xss-protection: 0&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 a3fb484d1976725d16c101a322c16b38.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: MAA51-P3&#xd;
+x-amz-cf-id: hhlROKe93tqnMmhlW6yFKR2ASmclCceW5vJBQ81rbZWdGnwWbSkyJQ==&#xd;
+server-timing: cfReqDur;dur=314.133&#xd;
+cf-team: 2af571baae0001c15d17fb4400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

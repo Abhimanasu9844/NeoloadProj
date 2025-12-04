@@ -1,0 +1,48 @@
+<virtual-user errorPolicy="GO_TO_NEXT_ITERATION"
+    failedAssertionPolicy="GO_TO_NEXT_ITERATION"
+    slaProfileEnabled="false" type="LEGACY" uid="16_R4_ManagParites">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="815719bb-db70-4dd0-b9d4-675264f39279"/>
+        <weighted-embedded-action uid="0da9d5f5-ce7d-4f7f-a61b-8293a8ae01b9"/>
+        <weighted-embedded-action uid="d48f1284-4efa-4665-b5a7-1c0eca236ca7"/>
+        <weighted-embedded-action uid="21b58bf4-0220-4bf5-8f73-a7922404b885"/>
+        <weighted-embedded-action uid="3cb07779-93af-4be2-9cc1-ace2aa299d8c"/>
+        <weighted-embedded-action uid="d53ac17e-b59c-47d9-91e6-3e88f6fc5cc3"/>
+        <weighted-embedded-action uid="398f0bcc-7c71-4c4c-bfd1-bec9433fb8f2"/>
+        <weighted-embedded-action uid="74794a52-b2d6-42d8-af55-d1fe73893fbf"/>
+        <weighted-embedded-action uid="536c835d-bbe6-4713-9436-fb60153e8e40"/>
+        <weighted-embedded-action uid="2acff724-9c95-47ac-a6c4-b2948cbd8bff"/>
+        <weighted-embedded-action uid="07461374-e1b8-43ca-9f16-b83a9128cc50"/>
+        <weighted-embedded-action uid="f5e5fe8e-b6f6-4d1c-8b03-77911f97d3d8"/>
+        <weighted-embedded-action uid="303b2b5d-86eb-4108-a4c7-4a2083c72e6e"/>
+        <weighted-embedded-action uid="06aa17b6-b600-4c32-90c2-78915bb37dff"/>
+        <weighted-embedded-action uid="fd0db5b4-fe80-44ce-aebc-aa1f6e972966"/>
+        <weighted-embedded-action uid="ad655acc-bb2d-46db-aaa1-082b6f9f046b"/>
+        <weighted-embedded-action uid="848507ee-956f-4436-947a-1d037bb42861"/>
+        <weighted-embedded-action uid="b2a9f743-be46-42c3-8726-bbc3e3587312"/>
+        <weighted-embedded-action uid="26fd15c6-e7e5-4335-8b5f-4724660c8ea1"/>
+        <weighted-embedded-action uid="4a766902-cd2c-4043-aff3-a8d52b0fb190"/>
+        <weighted-embedded-action uid="f7f50139-46a7-4a6d-abfe-e887d607558f"/>
+        <weighted-embedded-action uid="ab9db519-485f-4109-a672-8fcfd7af4908"/>
+        <weighted-embedded-action uid="3b9fa3e2-bc54-454d-8ab9-cbb8d4ce069d"/>
+        <weighted-embedded-action uid="e569fbfe-e74f-45a0-8c25-130ebefc71a8"/>
+        <weighted-embedded-action uid="5b6292cc-fbdb-4329-b0ac-d30e60cf0e09"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="1"
+        thinktimeRangeValue="0" thinktimeValue="0"/>
+</virtual-user>

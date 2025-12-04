@@ -1,0 +1,14 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC4_PL_OTP Exercised_07_Click on Save &amp; Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="c8de77a5-1a73-437b-8794-29b573fe08ca" weightsEnabled="false">
+    <weighted-embedded-action uid="bff8b64b-b9ff-44e7-bc17-1f4d2d5c146e"/>
+    <weighted-embedded-action uid="dcbdf881-0edd-44d8-b162-213bac604122"/>
+    <weighted-embedded-action uid="aa44d5af-d313-4e98-ae69-3ddd0b9c0e6e"/>
+    <weighted-embedded-action uid="191cf7cf-f3dd-44ae-ba0d-1756b129c9db"/>
+    <weighted-embedded-action uid="ac21883f-c1c6-4faf-bae2-508b796019c3"/>
+    <weighted-embedded-action uid="7739eccf-3e0e-46df-b81a-dcebffc147ae"/>
+    <weighted-embedded-action uid="87cf597a-934e-4da5-b96c-5d5be4fbd025"/>
+    <weighted-embedded-action uid="f178e727-d73e-4dce-87a9-d8bc9c2346ba"/>
+</basic-logical-action-container>

@@ -1,0 +1,13 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC5_VL_Prepare Completion_04_DashBoard Loading"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="3bf50809-75e7-4f8c-9e2e-6968d1c3d4dc" weightsEnabled="false">
+    <weighted-embedded-action uid="1fa2e01b-492e-4795-b762-09bae0bf2db7"/>
+    <weighted-embedded-action uid="f44e1c53-8e08-406b-a81b-95562eb02632"/>
+    <weighted-embedded-action uid="34958890-7f54-4beb-b149-df18d3475a81"/>
+    <weighted-embedded-action uid="f08ba204-4b21-4d65-a2c5-fde5ecfedb7d"/>
+    <weighted-embedded-action uid="245c485d-16f8-4c40-b3aa-19d3eb02f0ef"/>
+    <weighted-embedded-action uid="7bbbc6fd-d72b-4351-b45b-e5dbce2ba0dd"/>
+    <weighted-embedded-action uid="786d3d0c-98b9-4512-9707-f372e7123f2b"/>
+</basic-logical-action-container>

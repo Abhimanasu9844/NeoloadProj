@@ -1,0 +1,32 @@
+<try-action catch-assertions="false" catch-errors="true" name="try" uid="736476d0-7a20-46eb-b15d-343f44e12aa4">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="2a4c06ac-33f1-456d-b295-4fbc59f59e5c"/>
+        <weighted-embedded-action uid="e550e433-dd9f-45ee-80fa-ba7d98e49e54"/>
+        <weighted-embedded-action uid="937f9436-8855-4679-9f98-82b9ab076e2d"/>
+        <weighted-embedded-action uid="13844ce9-f3ef-4999-ad2f-3c7586734c0d"/>
+        <weighted-embedded-action uid="1528072c-ed2c-4d91-b307-603c85d34f70"/>
+        <weighted-embedded-action uid="5a0b8a0e-1ed8-42d8-843f-a92f959b6108"/>
+        <weighted-embedded-action uid="57b50b22-1e7d-461f-838c-7bc24ccd233e"/>
+        <weighted-embedded-action uid="82c92aab-1483-4f9c-a14a-c7a4de9170c0"/>
+        <weighted-embedded-action uid="85b4e7f9-2dad-4e78-aad2-10ac085ce0ca"/>
+        <weighted-embedded-action uid="7fc763e8-6e34-4d77-9cd8-7900c9ee36f3"/>
+        <weighted-embedded-action uid="f87184e9-d4a8-4d26-87de-132ec1dd4d82"/>
+        <weighted-embedded-action uid="7bb6463f-f6e9-4944-b6f2-07c2f864ab66"/>
+        <weighted-embedded-action uid="31b2a290-81d1-43f3-95e3-1daa88e2d1b2"/>
+        <weighted-embedded-action uid="3f80a656-29f7-4768-bb94-f96ed99368c6"/>
+        <weighted-embedded-action uid="2a442a09-1fba-4bd6-a927-a8b947375259"/>
+        <weighted-embedded-action uid="b002c28a-bc28-44fa-907b-9fddbb39b11a"/>
+        <weighted-embedded-action uid="9d6b6d1a-6c96-4df9-9b6d-fc414b77fc30"/>
+        <weighted-embedded-action uid="90a46b54-9249-45c0-b244-db0fde92b4ab"/>
+        <weighted-embedded-action uid="ab843fcb-bc6f-4c06-89ce-acdb36415e6f"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+        <weighted-embedded-action uid="fa5bb812-fafc-4b6f-a626-e4e6618cfa16"/>
+    </catch-container>
+</try-action>

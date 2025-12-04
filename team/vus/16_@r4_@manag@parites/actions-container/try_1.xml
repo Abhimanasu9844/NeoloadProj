@@ -1,0 +1,17 @@
+<try-action catch-assertions="false" catch-errors="true" name="try_1" uid="2acff724-9c95-47ac-a6c4-b2948cbd8bff">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="44fba2d9-e0d7-41c4-8f77-84b13a06353e"/>
+        <weighted-embedded-action uid="f64dcfe1-f8d5-4373-bdda-c8f910c0dda9"/>
+        <weighted-embedded-action uid="ef38db10-aebc-41c6-8fd9-b903f4537b65"/>
+        <weighted-embedded-action uid="d8e1a6bb-23f5-471e-9216-27fb6c856821"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+        <weighted-embedded-action uid="f3039728-4ac8-4dc1-bc02-4cca87e4d54e"/>
+    </catch-container>
+</try-action>

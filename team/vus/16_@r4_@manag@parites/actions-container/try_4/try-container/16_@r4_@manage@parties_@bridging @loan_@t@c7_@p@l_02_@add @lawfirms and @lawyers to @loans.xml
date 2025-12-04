@@ -1,0 +1,21 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_Bridging Loan_TC7_PL_02_Add Lawfirms and Lawyers to Loans"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="bfdc2f62-f5eb-4288-b3be-4e7e95f636b2" weightsEnabled="false">
+    <weighted-embedded-action uid="72e47c45-a4b7-4668-b7a7-741e2ce98902"/>
+    <weighted-embedded-action uid="6f56510f-d4d0-4cfe-8a6b-33572e12d689"/>
+    <weighted-embedded-action uid="7b21f5a7-ec31-4b50-b042-3c1a0be92c4a"/>
+    <weighted-embedded-action uid="832ea83f-fe91-41cd-b279-03a46d21cb96"/>
+    <weighted-embedded-action uid="438d1bab-5b7d-4677-8255-a23934aff913"/>
+    <weighted-embedded-action uid="33d472c1-fc34-4fad-86d1-e2cf8d22cef2"/>
+    <weighted-embedded-action uid="f4281f0f-b0e1-410e-8f12-7fa1303a19af"/>
+    <weighted-embedded-action uid="20750937-ca7f-4d7a-ae28-590d3759cfee"/>
+    <weighted-embedded-action uid="b6b1e232-829b-4e68-a04e-0f9cb0a77efe"/>
+    <weighted-embedded-action uid="f291dd46-9acb-4ec3-94e4-a75876c42480"/>
+    <weighted-embedded-action uid="ff84aafc-e8ca-437c-92f5-742fa4dbed96"/>
+    <weighted-embedded-action uid="39dfd411-8a74-4637-92b9-e7b259bfd1a3"/>
+    <weighted-embedded-action uid="693084dc-da4c-405b-9e10-36bfd26af94a"/>
+    <weighted-embedded-action uid="de9e5318-e2e8-4a87-beb5-b86dd7c7590b"/>
+    <weighted-embedded-action uid="e43df9db-76ae-47b3-b889-e1a0de673aa0"/>
+</basic-logical-action-container>

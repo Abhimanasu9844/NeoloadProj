@@ -1,0 +1,20 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_Bridging Loan_TC7_PL_01_Navigating to Parites tab"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="dfe23552-facd-465a-8f01-f7b04fc0c63b" weightsEnabled="false">
+    <weighted-embedded-action uid="27cee5b3-2b68-42f1-99bc-9cc1bf934ae0"/>
+    <weighted-embedded-action uid="f1232f15-9f90-431e-ae3f-c82da1767354"/>
+    <weighted-embedded-action uid="9f1b003c-934e-4c83-83c9-1d22568653a9"/>
+    <weighted-embedded-action uid="0058989c-227c-483c-8041-ba121d52c38f"/>
+    <weighted-embedded-action uid="2e51770b-9e51-4361-8359-95d86b683333"/>
+    <weighted-embedded-action uid="286d007e-b24c-4feb-a930-54e49e7897bc"/>
+    <weighted-embedded-action uid="b0acf7d4-8de6-40e7-8cba-147d7df1816e"/>
+    <weighted-embedded-action uid="6d862e49-feb6-4501-b836-5c98278d01f7"/>
+    <weighted-embedded-action uid="5d14b8a6-d2f9-44d0-8562-c853872970a1"/>
+    <weighted-embedded-action uid="48f0f18b-fe23-4577-92c2-6497358dc331"/>
+    <weighted-embedded-action uid="550e8b55-0855-4aae-93aa-59db7666afc6"/>
+    <weighted-embedded-action uid="52ffdbb1-7d70-418a-b7b1-ee49a01294b4"/>
+    <weighted-embedded-action uid="20dc83c8-8485-4d46-bb2b-83ff65c388ca"/>
+    <weighted-embedded-action uid="47945452-b567-494d-a18b-d4cbd775fd84"/>
+</basic-logical-action-container>

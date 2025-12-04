@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC5_VL_Prepare Completion_02_Login as Individual"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="09fa4805-1dfe-4269-9090-0c1cc46a628a" weightsEnabled="false">
+    <weighted-embedded-action uid="48ba5c29-9404-43b1-8ad0-679f2b4759b7"/>
+</basic-logical-action-container>

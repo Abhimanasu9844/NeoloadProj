@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_02_Click on Individual"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="3b9fa3e2-bc54-454d-8ab9-cbb8d4ce069d" weightsEnabled="false">
+    <weighted-embedded-action uid="27827084-4a54-4db4-8c7f-37f09a2ef12a"/>
+</basic-logical-action-container>

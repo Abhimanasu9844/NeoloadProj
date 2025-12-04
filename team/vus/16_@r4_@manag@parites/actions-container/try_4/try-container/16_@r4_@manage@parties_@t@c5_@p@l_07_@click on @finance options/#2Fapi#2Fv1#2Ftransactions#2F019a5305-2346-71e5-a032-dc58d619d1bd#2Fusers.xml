@@ -1,0 +1,64 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/v1/transactions/019a5305-2346-71e5-a032-dc58d619d1bd/users"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/4928406f-6e56-4f68-96d2-c7268cfd190f.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="4928406f-6e56-4f68-96d2-c7268cfd190f">
+    <embedded-action>831d9340-b11d-4bee-b255-5d928e933eea</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_eff4803d-5d8f-474b-8176-b83aafaffb85.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/api/v1/transactions/019a5305-2346-71e5-a032-dc58d619d1bd/users"
+    path="/api/v1/transactions/${C_Transactionid5}/users" postType="6"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/4928406f-6e56-4f68-96d2-c7268cfd190f.zip"
+    recordedResponseCode="200" responseSize="5065"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="831d9340-b11d-4bee-b255-5d928e933eea" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2f78336d-dd5c-479a-a1e0-8f589848b0d8</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2f78336d-dd5c-479a-a1e0-8f589848b0d8.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="sortBy"
+        recordRawValue="createdDate" separator="=" value="createdDate" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="sortOrder"
+        recordRawValue="ASC" separator="=" value="ASC" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="authorization" value="Bearer ${C_token5}"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/Finance"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/json&#xd;
+date: Wed, 05 Nov 2025 09:03:07 GMT&#xd;
+x-frame-options: DENY&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-dev-tm-fss-landing-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data: api.qrserver.com&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+x-content-type-options: nosniff&#xd;
+x-xss-protection: 0&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 4ce1dffd975b96d2d87df79a02b45ada.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: _h2KyZ1vVpuBn3nwXVdIzRockdiEJGNPnffKnzFFaWqZXObz2-PmCA==&#xd;
+server-timing: cfReqDur;dur=135.732&#xd;
+cf-team: 2af4da835800033cf461685400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

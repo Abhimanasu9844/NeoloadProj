@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC2_PL Accept Invite_08_Logout"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="4dac0f5d-1c0b-4e88-8d98-3df46f21a93e" weightsEnabled="false">
+    <weighted-embedded-action uid="9d7c63a0-1c0c-4c3c-8575-a4c6efa5998e"/>
+    <weighted-embedded-action uid="b30b67ad-574e-41e1-93e1-8d564ad0700f"/>
+    <weighted-embedded-action uid="1ab7be20-274a-404c-a7bb-4accc0c3bb63"/>
+</basic-logical-action-container>

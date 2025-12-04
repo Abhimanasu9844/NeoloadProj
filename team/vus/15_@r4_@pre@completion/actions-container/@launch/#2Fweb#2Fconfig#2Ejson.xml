@@ -1,0 +1,65 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/web/config.json"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/53d19bd9-684d-406c-abcc-eb04de452c06.zip"
+    slaProfileEnabled="false" thinkTime="903"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="53d19bd9-684d-406c-abcc-eb04de452c06">
+    <embedded-action>8abbba0c-3812-48f9-a990-878c1150999f</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_0af85032-b8f2-4529-aa5a-5f36aa4e101c.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json"
+    eTag="W/&quot;6911b360-72e&quot;" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false"
+    lastModified="Mon, 10 Nov 2025 09:41:52 GMT"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/web/config.json" path="/web/config.json"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/53d19bd9-684d-406c-abcc-eb04de452c06.zip"
+    recordedResponseCode="200" responseSize="1838"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="8abbba0c-3812-48f9-a990-878c1150999f" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_c438fb66-a685-4340-aadd-9b8004e56476</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_c438fb66-a685-4340-aadd-9b8004e56476.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="v"
+        recordRawValue="1762843063394" separator="="
+        value="1762843063394" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/json&#xd;
+date: Tue, 11 Nov 2025 06:37:42 GMT&#xd;
+content-encoding: br&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Mon, 10 Nov 2025 09:41:52 GMT&#xd;
+etag: W/"6911b360-72e"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 f12086334471835416d5dca0bfcdab44.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: BLR50-P3&#xd;
+x-amz-cf-id: GX5rePBGsQ8fFudEdliGvsa6suUgP9YM8xpKfGpYrh4AtuFbYI1wxA==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com sst-s3-sla-inlis-uatezapp-inlis01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=330.132&#xd;
+cf-team: 2b133b890600030b65e4849400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

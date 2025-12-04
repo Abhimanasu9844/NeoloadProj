@@ -1,0 +1,22 @@
+<try-action catch-assertions="false" catch-errors="true" name="try_4" uid="bdc0e248-2191-4b76-a8f1-273bc639f7d8">
+    <try-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed until an error or assertion occurs.</description>
+        <weighted-embedded-action uid="3bf50809-75e7-4f8c-9e2e-6968d1c3d4dc"/>
+        <weighted-embedded-action uid="c8eb461d-2785-4452-8c9a-d78ba00bcd90"/>
+        <weighted-embedded-action uid="9ec66020-2996-469e-beea-a5cd53aba811"/>
+        <weighted-embedded-action uid="a0da96e2-2c21-4fff-a088-453088a413f9"/>
+        <weighted-embedded-action uid="2fc1695a-a0ac-4a27-9d33-a9db3139ab54"/>
+        <weighted-embedded-action uid="77cf60f4-f956-4c9a-824e-c7cc7f1bafa6"/>
+        <weighted-embedded-action uid="015f5049-a392-4bb7-b740-4fcad57c738b"/>
+        <weighted-embedded-action uid="df037e2b-f644-44be-a1db-2aa0a3ae64fd"/>
+        <weighted-embedded-action uid="a15f0527-6e6e-4ef3-ba21-4cfccf559599"/>
+    </try-container>
+    <catch-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed when an error or assertion occurs in the Try container.</description>
+        <weighted-embedded-action uid="0fe678b8-bf51-42ab-b523-54acc7b81ab1"/>
+    </catch-container>
+</try-action>

@@ -1,0 +1,5 @@
+<delay-action duration="0" isThinkTime="true"
+    name="====TC2_PL_Respond to Invite===="
+    timeMode="MODE_RANGE_THINK_TIME"
+    timeRangeEnd="${ThinkTime.N_Max_ThinkTime}"
+    timeRangeStart="${ThinkTime.N_Min_ThinkTime}" uid="d53ac17e-b59c-47d9-91e6-3e88f6fc5cc3"/>

@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC1_VL_Submit application_19_Logout"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="4c24d276-57a3-4ed7-9c83-8fc73f873beb" weightsEnabled="false">
+    <weighted-embedded-action uid="a79bcdda-b146-4bb2-9f66-7a522484f2b0"/>
+    <weighted-embedded-action uid="ada1b3c8-444b-4468-b25e-39614f6fb6cf"/>
+    <weighted-embedded-action uid="ca3553e2-5d93-4c92-b7eb-806b89344379"/>
+    <weighted-embedded-action uid="1b483ed3-b12e-4229-b4d4-f03e9725ae5f"/>
+</basic-logical-action-container>

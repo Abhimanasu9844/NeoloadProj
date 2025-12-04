@@ -1,0 +1,17 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC4_PL_OTP Exercised_09_Select and Click &amp; Save Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="572631e0-7290-4e30-a937-044ec1addee8" weightsEnabled="false">
+    <weighted-embedded-action uid="2dcb557c-1d85-4c16-889e-aec873aa50d1"/>
+    <weighted-embedded-action uid="18418690-a319-43ae-bfd7-ee77236fb237"/>
+    <weighted-embedded-action uid="eb3b7ba8-10c5-4e65-805a-758eff4322af"/>
+    <weighted-embedded-action uid="87d11876-f0b7-4871-bb7c-8c62511d04ae"/>
+    <weighted-embedded-action uid="e408e9bf-55e7-4114-a3bc-7a689b238328"/>
+    <weighted-embedded-action uid="de1e3cbf-3502-409f-87f1-b0796fafc903"/>
+    <weighted-embedded-action uid="4d2b9fa7-3d80-40b0-802c-c46239c77853"/>
+    <weighted-embedded-action uid="6d27ccf9-df62-4f34-a030-eefe57a81894"/>
+    <weighted-embedded-action uid="bc0facf9-5e43-43ac-bcd1-0e6f6f1c7346"/>
+    <weighted-embedded-action uid="8f436705-0946-44bf-869c-5f4232db5698"/>
+    <weighted-embedded-action uid="5e0a03ba-e513-4df4-87d0-7aa57008616e"/>
+</basic-logical-action-container>

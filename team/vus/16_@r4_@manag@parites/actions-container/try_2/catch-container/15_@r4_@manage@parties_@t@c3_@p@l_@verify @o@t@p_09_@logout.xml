@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC3_PL_Verify OTP_09_Logout" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="5bcf04b7-d19d-4761-a721-c26223ff0667" weightsEnabled="false">
+    <weighted-embedded-action uid="d0f6ec81-503d-499a-bcc7-01163f10d964"/>
+    <weighted-embedded-action uid="e7d5ca20-2bfa-47dd-a619-84d59223833a"/>
+    <weighted-embedded-action uid="1f6a907c-5a99-4b8f-9a30-b4ef96e049b6"/>
+</basic-logical-action-container>

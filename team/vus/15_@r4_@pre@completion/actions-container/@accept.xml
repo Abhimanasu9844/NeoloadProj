@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0" name="Accept" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="4b810f88-d04f-4f9f-b11b-771ef1bab419" weightsEnabled="false">
+    <weighted-embedded-action uid="400f632d-1cfb-4500-9c56-e2053bb58f71"/>
+    <weighted-embedded-action uid="764ed3e4-e4db-473d-8c54-a210ba9a0b77"/>
+    <weighted-embedded-action uid="6a6e5f5b-6b41-413a-b2ed-205aa3553c9c"/>
+    <weighted-embedded-action uid="dcdffd77-56c7-46c6-a765-f6404114c59c"/>
+</basic-logical-action-container>

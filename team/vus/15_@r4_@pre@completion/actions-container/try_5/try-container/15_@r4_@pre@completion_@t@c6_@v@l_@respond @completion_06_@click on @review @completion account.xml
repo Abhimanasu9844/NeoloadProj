@@ -1,0 +1,16 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC6_VL_Respond Completion_06_Click on Review Completion account"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="9f5afe1c-f6b5-467b-ae17-bf2ae9ef74ac" weightsEnabled="false">
+    <weighted-embedded-action uid="9594bd5a-9b7b-451a-acad-dc24fc0ccf26"/>
+    <weighted-embedded-action uid="31c4174c-38bd-47ba-924f-9dd90e78ba1e"/>
+    <weighted-embedded-action uid="f7587ca2-c642-4790-8f87-5ac317df91dc"/>
+    <weighted-embedded-action uid="de3108f7-daf5-4c15-b2d9-c3426fcc45fc"/>
+    <weighted-embedded-action uid="d289b5e1-5886-4e8f-93b5-602895aa9b81"/>
+    <weighted-embedded-action uid="076d6afd-6001-43b3-8bc3-afa565907236"/>
+    <weighted-embedded-action uid="3b7d95d8-eb89-4940-a258-b0948b3132df"/>
+    <weighted-embedded-action uid="c929230e-643f-4488-97dc-2327948eab6a"/>
+    <weighted-embedded-action uid="0f92110e-2936-4a83-8d53-1be12e8abf41"/>
+    <weighted-embedded-action uid="92c46e51-c7f0-47b0-a53d-c83ee6a259c5"/>
+</basic-logical-action-container>

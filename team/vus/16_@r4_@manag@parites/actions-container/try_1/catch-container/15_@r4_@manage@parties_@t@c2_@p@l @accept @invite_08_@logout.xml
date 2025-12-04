@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC2_PL Accept Invite_08_Logout"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="f3039728-4ac8-4dc1-bc02-4cca87e4d54e" weightsEnabled="false">
+    <weighted-embedded-action uid="29222da5-839b-4a35-bed5-b4177620143b"/>
+    <weighted-embedded-action uid="9bf26d7c-f21c-422d-ad6d-6f719867e09f"/>
+    <weighted-embedded-action uid="9f82291c-0f34-4756-8026-e0f66172cd4e"/>
+</basic-logical-action-container>

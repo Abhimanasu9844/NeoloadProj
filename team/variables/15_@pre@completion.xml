@@ -1,0 +1,10 @@
+<variable-file delimiters="," filename="variables/15_PreCompletion.txt" name="15_PreCompletion" offset="3" order="1" policy="5" range="4" uid="5c9db830-40b9-4b2f-be03-a010b387fa1d" useFirstLine="true" whenOutOfValues="STOP_TEST">
+<column name="Lawfirm" number="7"/>
+<column name="Level" number="2"/>
+<column name="Postalcode" number="1"/>
+<column name="Purchasers" number="6"/>
+<column name="Unit" number="3"/>
+<column name="V_Lawyer" number="0"/>
+<column name="V_Name" number="5"/>
+<column name="Vendor" number="4"/>
+</variable-file>

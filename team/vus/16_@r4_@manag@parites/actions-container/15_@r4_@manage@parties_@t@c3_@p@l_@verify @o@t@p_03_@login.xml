@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC3_PL_Verify OTP_03_Login" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="06aa17b6-b600-4c32-90c2-78915bb37dff" weightsEnabled="false">
+    <weighted-embedded-action uid="7fc0309f-ed50-42e8-8456-0af9e4294f09"/>
+    <weighted-embedded-action uid="619a3d8c-ee80-4faf-889e-13b00895b7aa"/>
+</basic-logical-action-container>

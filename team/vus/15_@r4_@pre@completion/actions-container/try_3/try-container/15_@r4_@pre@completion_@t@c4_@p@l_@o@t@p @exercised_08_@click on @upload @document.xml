@@ -1,0 +1,11 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC4_PL_OTP Exercised_08_Click on Upload Document"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="c52fe2d0-c9a5-4ff3-adc5-763756823e0b" weightsEnabled="false">
+    <weighted-embedded-action uid="16e60576-1233-4f93-bfa3-4af11586e0ad"/>
+    <weighted-embedded-action uid="b8708c00-e17c-4677-9245-be1d98311bf9"/>
+    <weighted-embedded-action uid="6deeb607-395b-4b52-9334-68cb85167ffb"/>
+    <weighted-embedded-action uid="bf40715a-1903-4954-a07c-0feb0925915e"/>
+    <weighted-embedded-action uid="15bf811d-07b9-47a0-97b7-61f233cdaa77"/>
+</basic-logical-action-container>

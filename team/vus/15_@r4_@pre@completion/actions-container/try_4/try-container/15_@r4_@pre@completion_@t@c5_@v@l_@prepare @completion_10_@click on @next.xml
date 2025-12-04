@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC5_VL_Prepare Completion_10_Click on Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="015f5049-a392-4bb7-b740-4fcad57c738b" weightsEnabled="false">
+    <weighted-embedded-action uid="313ccaab-d97d-462a-bf52-254921268306"/>
+    <weighted-embedded-action uid="7611c7b6-063e-4f07-9274-17ae1e21b5da"/>
+</basic-logical-action-container>

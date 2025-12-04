@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_13_Click on Purchaser Lawfirm"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="f87184e9-d4a8-4d26-87de-132ec1dd4d82" weightsEnabled="false">
+    <weighted-embedded-action uid="317c9a15-0733-4fef-971c-47de6d2a0330"/>
+    <weighted-embedded-action uid="659418ca-01bc-45f7-8507-e7cb55014a04"/>
+    <weighted-embedded-action uid="9363dc5d-17b3-4ba8-98de-3be2c011dff1"/>
+</basic-logical-action-container>

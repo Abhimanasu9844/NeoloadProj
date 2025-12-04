@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0" name="Launch" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="02d92550-3ecc-4057-9578-f84e2730232c" weightsEnabled="false">
+    <weighted-embedded-action uid="4a7de4e8-cbeb-4f70-b5ba-30367ed24fab"/>
+    <weighted-embedded-action uid="53d19bd9-684d-406c-abcc-eb04de452c06"/>
+    <weighted-embedded-action uid="4e596bf5-d835-437e-ac27-9494128d6b39"/>
+</basic-logical-action-container>

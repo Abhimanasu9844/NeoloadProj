@@ -1,0 +1,16 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC5_VL_Prepare Completion_06_Click on Prepare Completion"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="9ec66020-2996-469e-beea-a5cd53aba811" weightsEnabled="false">
+    <weighted-embedded-action uid="7fc82d13-25b3-46d1-ba79-fa4116c440ab"/>
+    <weighted-embedded-action uid="54b83c2e-2fad-4fb3-bc90-737d747b9929"/>
+    <weighted-embedded-action uid="b7df2f1c-1406-4f1e-b039-2af2d8bb7000"/>
+    <weighted-embedded-action uid="5c567835-adfb-4e0e-9924-37cfd8d75cdf"/>
+    <weighted-embedded-action uid="3bb9aee5-6b19-4b87-9b1f-2be6ea63941c"/>
+    <weighted-embedded-action uid="a54e4b77-8951-47c9-9a42-5ff8def44a13"/>
+    <weighted-embedded-action uid="cc198673-2414-4019-ab33-8de6053e08e7"/>
+    <weighted-embedded-action uid="c333bccd-57c4-47ed-bd8d-47aed2b5abd9"/>
+    <weighted-embedded-action uid="d5b28a0c-f2c3-49ac-8322-f94e04cc275c"/>
+    <weighted-embedded-action uid="c888c550-c85e-4a07-839e-c2d35258e83e"/>
+</basic-logical-action-container>

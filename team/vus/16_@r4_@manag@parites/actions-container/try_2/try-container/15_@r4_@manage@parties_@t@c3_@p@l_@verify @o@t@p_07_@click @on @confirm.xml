@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC3_PL_Verify OTP_07_Click On Confirm"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="23253c1a-62ee-443f-80d7-25df42ee9d47" weightsEnabled="false">
+    <weighted-embedded-action uid="c242fc8d-04ae-422c-a047-d4edfc55a578"/>
+    <weighted-embedded-action uid="5f002e87-7ff9-4f80-b2b2-1e7a0ae49fb7"/>
+    <weighted-embedded-action uid="64c2112f-b896-45be-96fe-fa735e7c7292"/>
+    <weighted-embedded-action uid="4bf29f0c-9f87-4365-8ba4-00a90f80fba8"/>
+    <weighted-embedded-action uid="96f3ea4f-c411-4bfe-8827-882c6d344355"/>
+    <weighted-embedded-action uid="cba0d2e3-fcff-4155-b417-f77f826625b2"/>
+</basic-logical-action-container>

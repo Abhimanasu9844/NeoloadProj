@@ -1,0 +1,14 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0" name="Login" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="633dc1d1-6864-4a9b-93d6-27ba50faad44" weightsEnabled="false">
+    <weighted-embedded-action uid="270c3626-a053-40a1-89fe-84a15cc909cc"/>
+    <weighted-embedded-action uid="75b77964-d816-4c70-86b2-84a6fd352bcd"/>
+    <weighted-embedded-action uid="462dc2ea-6b3c-4901-9745-b5002cec2843"/>
+    <weighted-embedded-action uid="b02ca97f-173b-451a-8c30-187de4aebd55"/>
+    <weighted-embedded-action uid="dddb3f85-a16d-42cb-aa16-6713ba9f8723"/>
+    <weighted-embedded-action uid="cbbde1ff-a2aa-4ba5-bde3-1275bab63f02"/>
+    <weighted-embedded-action uid="b9b44745-0e4b-47d7-8a32-2e7c21c90271"/>
+    <weighted-embedded-action uid="930e846b-bc01-48b2-8a5f-bd83b067e777"/>
+    <weighted-embedded-action uid="3e90f627-dc3b-435a-9371-83f661ffae9f"/>
+</basic-logical-action-container>

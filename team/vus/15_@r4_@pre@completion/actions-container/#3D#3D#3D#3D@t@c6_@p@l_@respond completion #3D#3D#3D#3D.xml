@@ -1,0 +1,5 @@
+<delay-action duration="0" isThinkTime="true"
+    name="====TC6_PL_Respond completion ===="
+    timeMode="MODE_RANGE_THINK_TIME"
+    timeRangeEnd="${ThinkTime.N_Max_ThinkTime}"
+    timeRangeStart="${ThinkTime.N_Min_ThinkTime}" uid="612be40f-3190-4369-8530-6d4769d13fe2"/>

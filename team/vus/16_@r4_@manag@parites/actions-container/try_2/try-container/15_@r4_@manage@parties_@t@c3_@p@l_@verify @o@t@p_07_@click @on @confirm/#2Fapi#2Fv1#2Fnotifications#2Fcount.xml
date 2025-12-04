@@ -1,0 +1,61 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/v1/notifications/count" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/96f3ea4f-c411-4bfe-8827-882c6d344355.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="96f3ea4f-c411-4bfe-8827-882c6d344355">
+    <embedded-action>3c3a63f9-252e-44d1-8003-e59a0f3dafce</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_62dd0439-80c0-4dbd-8c07-6a002e2c4459.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/api/v1/notifications/count"
+    path="/api/v1/notifications/count" postType="6"
+    recordedArtifactZipFileName="team/vus/16_@r4_@manag@parites/%resources%/recorded-artifacts/96f3ea4f-c411-4bfe-8827-882c6d344355.zip"
+    recordedResponseCode="200" responseSize="44"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="3c3a63f9-252e-44d1-8003-e59a0f3dafce" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_aaa7c95e-aec2-41ac-9df6-7d3a62922600</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_aaa7c95e-aec2-41ac-9df6-7d3a62922600.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="false" name="search"
+        recordRawValue="deliveryModeCode=SYSTEMNOTIFY" separator="="
+        value="deliveryModeCode=SYSTEMNOTIFY" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="authorization" value="Bearer ${C_token3}"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/WetInkSuccess"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/json&#xd;
+date: Wed, 05 Nov 2025 08:38:59 GMT&#xd;
+x-frame-options: DENY&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-dev-tm-fss-landing-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data: api.qrserver.com&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+x-content-type-options: nosniff&#xd;
+x-xss-protection: 0&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 4ce1dffd975b96d2d87df79a02b45ada.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: SIN3-P1&#xd;
+x-amz-cf-id: wXMjeBPjfoxiuJNFuCSW-qjjkKnli_EDMg6LML3gy7vPHi8Pin5ILQ==&#xd;
+server-timing: cfReqDur;dur=73.192&#xd;
+cf-team: 2af4c4699c00033cf455293400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

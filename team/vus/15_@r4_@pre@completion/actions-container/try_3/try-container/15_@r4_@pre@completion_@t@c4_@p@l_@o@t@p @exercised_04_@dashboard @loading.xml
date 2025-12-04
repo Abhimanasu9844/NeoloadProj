@@ -1,0 +1,13 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC4_PL_OTP Exercised_04_Dashboard Loading"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="5bee6935-1ea1-4bd5-a67a-9f69fba62b8e" weightsEnabled="false">
+    <weighted-embedded-action uid="1e79f613-295e-41d9-9ecf-5b42281d9b99"/>
+    <weighted-embedded-action uid="5f226bb3-6f85-4192-a9d4-05bb29505cac"/>
+    <weighted-embedded-action uid="5f88e899-f999-465d-823e-40b4ff49cbc3"/>
+    <weighted-embedded-action uid="be8aca7e-1d0c-423b-9509-b7862532ec33"/>
+    <weighted-embedded-action uid="5b7853ee-4155-4c83-b2aa-245fb32b1e99"/>
+    <weighted-embedded-action uid="21945748-c7a8-4c9c-b108-e28b933e14c3"/>
+    <weighted-embedded-action uid="bb701f64-f197-4c47-9f90-c5b4469cc1ed"/>
+</basic-logical-action-container>

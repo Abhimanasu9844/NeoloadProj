@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC7_PL_Prepare PL Statement_08_Click on Submit"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="a4608f98-d000-4a75-a8cc-726ea2cc08bf" weightsEnabled="false">
+    <weighted-embedded-action uid="8ca5239b-682c-4ed0-be8a-8700d8405981"/>
+    <weighted-embedded-action uid="005d3224-4b6c-4286-8e98-3daa12d4654a"/>
+    <weighted-embedded-action uid="0cddaeb8-0210-4cc3-a3cd-2e250fb9dacd"/>
+    <weighted-embedded-action uid="36779e79-4f40-4d96-b29a-359d97859fa4"/>
+    <weighted-embedded-action uid="fd03384d-d65f-49f5-951c-93d7d7525581"/>
+    <weighted-embedded-action uid="7aba98cb-2467-4afc-a3d1-eabb67cb7c11"/>
+</basic-logical-action-container>

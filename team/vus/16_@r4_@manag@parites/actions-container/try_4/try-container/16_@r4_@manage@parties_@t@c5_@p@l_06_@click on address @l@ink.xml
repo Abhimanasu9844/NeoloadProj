@@ -1,0 +1,17 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_06_Click on address LInk"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="b63309cc-2dd7-484c-aad7-d227ee2596b8" weightsEnabled="false">
+    <weighted-embedded-action uid="82d014ea-8e18-48c8-b952-9ffc1e0d906c"/>
+    <weighted-embedded-action uid="e9f93c37-ffd5-4e56-a3e0-4f3ce33293dc"/>
+    <weighted-embedded-action uid="7bec1500-e698-4b44-bcef-a55d5de7eda1"/>
+    <weighted-embedded-action uid="41c7d4b2-9ea3-45a2-97b9-3f0be3211b6f"/>
+    <weighted-embedded-action uid="f29436a5-a47f-4352-be48-50cb26c42684"/>
+    <weighted-embedded-action uid="79d7f99b-fb55-4618-aaf5-0eefda91d64a"/>
+    <weighted-embedded-action uid="bebd135a-c648-4e62-8895-0dfa4a69fe48"/>
+    <weighted-embedded-action uid="f808548d-20eb-4172-aee5-5a1b0acda6e7"/>
+    <weighted-embedded-action uid="b8d4e5a2-481c-4101-8885-c3969f7fa582"/>
+    <weighted-embedded-action uid="d337a100-0bee-4aac-ba6a-c96138f9cdcd"/>
+    <weighted-embedded-action uid="94894295-ed1c-4dff-b269-75e48fb11310"/>
+</basic-logical-action-container>

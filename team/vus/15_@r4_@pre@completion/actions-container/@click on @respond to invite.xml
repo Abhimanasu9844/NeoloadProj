@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0" name="Click on Respond to invite" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="cf7096c4-a1c0-4fc1-80bf-19407425a3dc" weightsEnabled="false">
+    <weighted-embedded-action uid="5339da8c-870f-4ef1-9f2a-f30ceda9438e"/>
+    <weighted-embedded-action uid="1f86839c-3d51-42ec-a4cb-c2125570b2a1"/>
+</basic-logical-action-container>

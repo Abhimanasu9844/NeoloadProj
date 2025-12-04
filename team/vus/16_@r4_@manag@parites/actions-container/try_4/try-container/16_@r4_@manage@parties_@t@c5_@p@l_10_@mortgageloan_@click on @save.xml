@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_10_Mortgageloan_Click on Save"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="acf176e2-6862-4711-89e6-87aa514d9a1f" weightsEnabled="false">
+    <weighted-embedded-action uid="44b64fa2-18fd-479f-9c05-06f71282c99e"/>
+</basic-logical-action-container>

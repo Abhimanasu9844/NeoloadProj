@@ -1,0 +1,18 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC3_PL_Verify OTP_06_Click On verify OTP"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="d40888e0-140f-4293-bbbb-68aec82cfe48" weightsEnabled="false">
+    <weighted-embedded-action uid="0faf6398-1032-43aa-98fb-be0f862cc35f"/>
+    <weighted-embedded-action uid="0b3e5b29-5a19-4729-aaba-29c9c52cae41"/>
+    <weighted-embedded-action uid="9110c31d-be6a-497f-82af-53bbfe62240b"/>
+    <weighted-embedded-action uid="f7b6343a-b0bf-48f4-ae2a-9862dee41946"/>
+    <weighted-embedded-action uid="c3959249-1130-4e8b-afd6-590e1c5d6ab3"/>
+    <weighted-embedded-action uid="601bfc7a-34d9-4566-915e-df9d2c03f0ef"/>
+    <weighted-embedded-action uid="53e0e7f0-01e1-4361-8b5f-1a4feef7e561"/>
+    <weighted-embedded-action uid="8136f898-e111-45c1-922f-852c397a8426"/>
+    <weighted-embedded-action uid="df6accf7-4296-4e4c-878f-41638233904c"/>
+    <weighted-embedded-action uid="01e93635-a6e3-44bd-8488-ed9c00d7548c"/>
+    <weighted-embedded-action uid="4c34c32f-c2e7-46b9-9132-8e1e09b085db"/>
+    <weighted-embedded-action uid="b3e2267d-a033-4479-981b-bb605ea6c928"/>
+</basic-logical-action-container>

@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC5_VL_Prepare Completion_07_Add Appportionment"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="a0da96e2-2c21-4fff-a088-453088a413f9" weightsEnabled="false">
+    <weighted-embedded-action uid="b928328b-adf1-46e6-a890-4fc5643b64cb"/>
+</basic-logical-action-container>

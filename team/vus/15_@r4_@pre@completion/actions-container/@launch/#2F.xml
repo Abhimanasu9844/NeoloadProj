@@ -1,0 +1,62 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/4a7de4e8-cbeb-4f70-b5ba-30367ed24fab.zip"
+    slaProfileEnabled="false" thinkTime="153"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="4a7de4e8-cbeb-4f70-b5ba-30367ed24fab">
+    <embedded-action>28ff6071-4f7d-4819-92a0-8aef9432daf8</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_dbd0f720-6888-47cc-9aca-bbc1661fabb5.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html"
+    eTag="W/&quot;6910d393-67e&quot;" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false"
+    lastModified="Sun, 09 Nov 2025 17:46:59 GMT"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/" path="/" postType="6"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/4a7de4e8-cbeb-4f70-b5ba-30367ed24fab.zip"
+    recordedResponseCode="200" responseSize="1662"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="28ff6071-4f7d-4819-92a0-8aef9432daf8" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5b9c2c88-dcc3-4215-b745-b68d5ba1a066.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5b9c2c88-dcc3-4215-b745-b68d5ba1a066.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-fetch-site" value="none"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: text/html&#xd;
+date: Tue, 11 Nov 2025 06:37:40 GMT&#xd;
+content-encoding: br&#xd;
+server: nginx/1.29.3&#xd;
+last-modified: Sun, 09 Nov 2025 17:46:59 GMT&#xd;
+etag: W/"6910d393-67e"&#xd;
+vary: Origin&#xd;
+vary: Origin&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 f12086334471835416d5dca0bfcdab44.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: BLR50-P3&#xd;
+x-amz-cf-id: z4i9vH1JY_5pvoju5NLwGgfx-_2MTKaFbl-KYr8LV3Yh6gWpouSpYQ==&#xd;
+x-xss-protection: 1; mode=block&#xd;
+x-frame-options: SAMEORIGIN&#xd;
+referrer-policy: strict-origin-when-cross-origin&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com sst-s3-sla-inlis-uatezapp-inlis01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data:  api.qrserver.com;&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload&#xd;
+x-robots-tag: noindex, nofollow&#xd;
+x-sla-dcp: Govtech2024&#xd;
+server-timing: cfReqDur;dur=370.495&#xd;
+cf-team: 2b133b819900030b65e479f400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

@@ -1,0 +1,13 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC3_PL_Verify OTP_04_Dashboard Loading"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="0f7ab5cc-f1d1-4cee-80be-0e30ca51ec7d" weightsEnabled="false">
+    <weighted-embedded-action uid="25f5d8cf-f47d-4a74-a6e5-d8b156de6bc3"/>
+    <weighted-embedded-action uid="73be5a6c-f009-4c68-a378-26b55151998a"/>
+    <weighted-embedded-action uid="f6f15aa0-d38d-4d5c-a4c4-46297b859798"/>
+    <weighted-embedded-action uid="f26e49b3-ee86-4140-b4e2-d06fd4bd677a"/>
+    <weighted-embedded-action uid="b3a8a590-46c0-4938-bb51-8f3c069c0157"/>
+    <weighted-embedded-action uid="f15f26d5-ee80-4ce5-ba94-115364ca1722"/>
+    <weighted-embedded-action uid="f1353faf-d91f-4f45-aa4c-f74f5b3062a7"/>
+</basic-logical-action-container>

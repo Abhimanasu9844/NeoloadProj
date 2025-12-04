@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC1_VL_Submit application_06_Click on Next"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="7809c763-034e-4caa-b135-ca5956b10d5b" weightsEnabled="false">
+    <weighted-embedded-action uid="ab918a94-3e32-4dfc-9943-8cd838215104"/>
+</basic-logical-action-container>

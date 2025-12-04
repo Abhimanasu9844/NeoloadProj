@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_09_Mortgageloan_Upload"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="29956837-b769-44b8-9314-f0534080e4c7" weightsEnabled="false">
+    <weighted-embedded-action uid="e54a6688-113c-4f6c-8921-6e223c6c3fdf"/>
+    <weighted-embedded-action uid="532e8bc4-9653-4457-9061-940a3fce7a42"/>
+    <weighted-embedded-action uid="6f855ac0-48ef-4b42-bd39-a4afdd1bea4f"/>
+    <weighted-embedded-action uid="ba1099f5-dd68-4421-89a9-29fe847938ba"/>
+    <weighted-embedded-action uid="8fd5ffd5-0357-40c6-8108-5dd8088c1de3"/>
+    <weighted-embedded-action uid="9361580c-71d9-4797-a328-6a812f014329"/>
+</basic-logical-action-container>

@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC2_PL Accept Invite_01_Launch"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="610c1cfa-654f-4b90-916e-4c4f7f7304f3" weightsEnabled="false">
+    <weighted-embedded-action uid="a16e5f49-ef29-488e-a197-86cded94fd67"/>
+    <weighted-embedded-action uid="ec1ce654-cd07-4eb8-b07c-5b9578f0919b"/>
+</basic-logical-action-container>

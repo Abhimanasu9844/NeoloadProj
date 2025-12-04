@@ -1,0 +1,13 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC2_PL Accept Invite_04_Dashboard Loading"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="44fba2d9-e0d7-41c4-8f77-84b13a06353e" weightsEnabled="false">
+    <weighted-embedded-action uid="387e023d-9e87-479d-a9dc-c73b071894e5"/>
+    <weighted-embedded-action uid="1fada6c6-b6e9-4603-8bed-9fa7d33e383c"/>
+    <weighted-embedded-action uid="13067440-fc09-4c70-8939-1365aca24ade"/>
+    <weighted-embedded-action uid="edfc6a0c-7674-4c1f-99b2-e37ff910c2ac"/>
+    <weighted-embedded-action uid="772c193c-d314-40cf-99dc-cbc96eb0e2a8"/>
+    <weighted-embedded-action uid="bd63f056-9c0a-487f-bb93-5053f4af191b"/>
+    <weighted-embedded-action uid="bf940f73-0e7f-4973-9dff-4c31dc031b9d"/>
+</basic-logical-action-container>

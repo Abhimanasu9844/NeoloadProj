@@ -1,0 +1,300 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/v1/documents/upload/initiate"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/68ad87fd-91b5-4be5-b3b0-32e6d4253e28.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="68ad87fd-91b5-4be5-b3b0-32e6d4253e28">
+    <embedded-action>fc4103b3-02bc-4db6-85b2-31d045d14507</embedded-action>
+    <embedded-action>1af499a4-a0e5-4cec-b76b-85abbfb02235</embedded-action>
+    <embedded-action>3cc76f7e-790a-4917-ab35-871a07ca03b2</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_056eb8ed-580c-4b9b-be1e-c8db8b06304b.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json"
+    eTag="W/&quot;8e7ed19e9288d95ab4da1f9702195961&quot;"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    lastModified="Wed, 23 Oct 2024 09:51:12 GMT"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/api/v1/documents/upload/initiate"
+    path="/api/v1/documents/upload/initiate" postCharset="ISO-8859-1"
+    postType="4"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/68ad87fd-91b5-4be5-b3b0-32e6d4253e28.zip"
+    recordedResponseCode="200" responseSize="2116"
+    serverUid="demo-dcp.sla.gov.sg" slaProfileEnabled="false"
+    uid="fc4103b3-02bc-4db6-85b2-31d045d14507" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_01b57904-bde5-48d8-91ab-3a0b2318a09b</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_01b57904-bde5-48d8-91ab-3a0b2318a09b.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple=".pdf" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_URLID"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="sst-s3-sla-dcp-uatez-docs-scan-stg-01\.s3\.ap-southeast-1\.amazonaws\.com/(.*?)\.pdf"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com/"
+        template="$1$" templateAdv="$1$"
+        uid="e7166fc2-410d-44ef-a0fa-e4be08ed6bf6" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&amp;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_Security-Toke"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="X-Amz-Security-Token=(.*?)&amp;" regExpAdv=""
+        setDefaultValue="true" startsWithSimple="X-Amz-Security-Token="
+        template="$1$" templateAdv="$1$"
+        uid="046431bd-b91f-4ad7-b963-5e5ea2130973" valueEncoded="true"
+        valueUrlEncoded="true" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_X-Amz-Signature"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="X-Amz-Signature=(.*?)&quot;" regExpAdv=""
+        setDefaultValue="true" startsWithSimple="X-Amz-Signature="
+        template="$1$" templateAdv="$1$"
+        uid="0a474eb9-bf3c-4da8-834b-609e215b9071" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&amp;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_X-Amz-Credential"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="X-Amz-Credential=(.*?)&amp;" regExpAdv=""
+        setDefaultValue="true" startsWithSimple="X-Amz-Credential="
+        template="$1$" templateAdv="$1$"
+        uid="c3ea755a-17cf-4c2d-b994-7d901fe0b980" valueEncoded="true"
+        valueUrlEncoded="true" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&amp;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_X-Amz-Date"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="X-Amz-Date=(.*?)&amp;" regExpAdv=""
+        setDefaultValue="true" startsWithSimple="X-Amz-Date="
+        template="$1$" templateAdv="$1$"
+        uid="c14127da-e561-4490-991d-bf8c91d56d35" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&amp;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_X-Amz-Algorithm"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="X-Amz-Algorithm=(.*?)&amp;" regExpAdv=""
+        setDefaultValue="true" startsWithSimple="X-Amz-Algorithm="
+        template="$1$" templateAdv="$1$"
+        uid="0fe48692-a739-4d73-a981-851412d3d95a" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="1" matchNumberAdv="1"
+        matchNumberSimple="1" name="C_documentId"
+        refererUid="01d53350-77c4-48f9-a5c8-7eb45b5e5e7e"
+        regExp="&quot;documentId&quot;:&quot;(.*?)&quot;" regExpAdv=""
+        setDefaultValue="true"
+        startsWithSimple="&quot;documentId&quot;:&quot;" template="$1$"
+        templateAdv="$1$" uid="6a92d445-ef49-4847-acb5-1cc2c8bde44b" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://demo-dcp.sla.gov.sg/WetInkOtpSigned"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://demo-dcp.sla.gov.sg"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer ${C_token1}"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="content-type" value="application/json"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+content-type: application/json&#xd;
+date: Wed, 05 Nov 2025 07:44:48 GMT&#xd;
+x-frame-options: DENY&#xd;
+content-security-policy: default-src 'self' blob: 'unsafe-inline' cdn.jsdelivr.net fonts.googleapis.com fonts.gstatic.com assets.dcube.cloud www.onemap.gov.sg sst-s3-sla-dcp-dev-tm-fss-landing-01.s3.ap-southeast-1.amazonaws.com app.singpass.gov.sg api.qrserver.com; img-src 'self' data: api.qrserver.com&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+x-content-type-options: nosniff&#xd;
+x-xss-protection: 0&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-cache: Miss from cloudfront&#xd;
+via: 1.1 5f9eca41d3ce3141b90604391dc22686.cloudfront.net (CloudFront)&#xd;
+x-amz-cf-pop: BLR50-P3&#xd;
+x-amz-cf-id: uO6wez6DhJml5_buo32D5oJqUC8MhueJ9KRMn_toIBnK1-4YvAqmNg==&#xd;
+server-timing: cfReqDur;dur=272.045&#xd;
+cf-team: 2af492cf4300033cf4344fb400000001</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+    <textPostContent><![CDATA[{"documentTypeCode":"5400a6f3-be0e-4710-8c62-c561e1468025","fileName":"3-mb-sample-pdf-file.pdf","documentId":""}]]></textPostContent>
+</http-action>
+<http-action actionType="1" binaryType="FILE"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="OPTIONS"
+    name="/1894acbe-243d-4116-a34e-168442027686_1762328688679.pdf"
+    path="/${C_URLID}.pdf" postType="2"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/68ad87fd-91b5-4be5-b3b0-32e6d4253e28.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com"
+    slaProfileEnabled="false" uid="1af499a4-a0e5-4cec-b76b-85abbfb02235" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_8556ecc8-ad02-4f59-99b4-69b7de52da14</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_30fbfb94-15d7-4d2d-aba4-208bd15b9b2c.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true"
+        name="X-Amz-Security-Token"
+        recordRawValue="IQoJb3JpZ2luX2VjELv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkYwRAIgJe0hdtV6Q22ScfCkKXEIRcmn1%2FBgvy%2BRuBRJTrYVv1cCIA3ducUOQqABK%2F3UA6pEESG4Jt%2Bixv0MJA07xtByGR5uKtMFCIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMNDcxMTEyOTUwMDczIgwWLgV6oEHQ7WMwSdoqpwV%2BvXgQo0%2BW8Iam5ZHkefTZ%2BxdT%2BRr8SamOVGY%2BF1OiveBpc9IBASxJPZqJllf5uVD9puyGBmRPv3LpbkiRnuuQnrPUTKsXl6DA9GQpPxSWHWJb0Eh93I0TCxAu9OyMKB1kh94udg5Bzc86eYQDBW%2BmyzmRf81gD%2BIdgJc%2BCZSbSfRMlHUUtfxpM4boa11POy%2BMZaF9j9u3fvHI2AgfCxkDTfgZRzbxo17BDnpFdDJndINAzma2dS5Jzi9f%2F2qCJ023lfHikO9%2F0co32NVmbKzMvjDBUHY9T6fdsRZ6h0XUX2AlJxCWkG1nopOYD0Ud3PgFTuvfobt3fJdw%2FvsEaP6wu7GZcf%2BDgy8CkF9FthHyi6UxPdulvgQkKY4G6IOnt1e62ljpzfxL%2BJdxct186KcFhl%2Fw5%2BIxX9zLAfA3YegN7HN4KsHdS%2BA4lnRqlHPCagbZXA4CP4%2F0Ao1ntJXSt%2FoOSHy13iiubiVbyK6U1paSQ0ZZIvSzcSt8KdjKkUvP%2Fzn8glyqkHHNykz4w2P4gIGFEYqE7%2BgQanoWff2eI4%2BvMz%2F4bpd01Gk%2BL312h%2Fv2ckEk4fsaCKEGKUPo%2FPIG%2FFo%2BUyacKFsafoaTktUaJWUKLBcxK1asZPJ4rmuO56esMjGL27bhWH9eS%2F9EhrIEacK61cY%2B7r4Mhscsfah1USLYApzpriJUDfscUYzmnJkUMYtTuZXuxnFwFwYFapZ365ZnG5L%2Ba9OJu%2F1k3cvwE6KI3S6BfkpbhbS1c2L%2BV5cMh3NdpAJXiY2hQ6Iv1J7edpar9fr4CwfHj9icIBw3Jm6DxuvWImQgR0RQq2jdhPzAy70X%2FIB6kfH1kIjJ4F85WPUPbVTR2vwe62t6B1Ew8jwhkLsNzIu82F8FwFn9dgzx10R1%2FD%2FqG9cHMM7%2BqsgGOrIBmbzvgV9%2FbUgKvRW69gExcX1ovH%2Fl%2BLPsEg4vQhWjbIEQYFE71YmikQSGaxN8bylp6wDePiwHSy4yRNf7kHN2LPnM465cyKYLFOSqPKyta%2BLP3gSjs8AsR5URleXuy2BZjuxlP7XW1ipw0hiEOKzE%2BNCKn%2FsYG6NuqKg6JxDxdc1fuTUxvKr401y2Zt5c3jgMqHklnrAiDhS58Q7hHLSAkZePSEeVfQ71ZY7xDsZxFOSsEQ%3D%3D"
+        separator="=" value="${C_Security-Toke}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="X-Amz-Algorithm" recordRawValue="AWS4-HMAC-SHA256"
+        separator="=" value="${C_X-Amz-Algorithm}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="X-Amz-Date"
+        recordRawValue="20251105T074448Z" separator="="
+        value="${C_X-Amz-Date}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="X-Amz-SignedHeaders" recordRawValue="host%3Bx-amz-meta-id"
+        separator="=" value="host;x-amz-meta-id" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="X-Amz-Credential"
+        recordRawValue="ASIAW3MEFEE4WHD6NUTE%2F20251105%2Fap-southeast-1%2Fs3%2Faws4_request"
+        separator="=" value="${C_X-Amz-Credential}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="X-Amz-Expires"
+        recordRawValue="300" separator="=" value="300" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="X-Amz-Signature"
+        recordRawValue="1d8095f5255f5b9a6631ab472d3138ad0f9785360dcefea79ef460593b96ebc4"
+        separator="=" value="${C_X-Amz-Signature}" valueMode="USE_VALUE"/>
+    <header name="Accept" value="*/*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Access-Control-Request-Headers" value="content-type,x-amz-meta-id"/>
+    <header name="Access-Control-Request-Method" value="PUT"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Host" value="sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com"/>
+    <header name="Origin" value="https://demo-dcp.sla.gov.sg"/>
+    <header name="Referer" value="https://demo-dcp.sla.gov.sg/"/>
+    <header name="Sec-Fetch-Dest" value="empty"/>
+    <header name="Sec-Fetch-Mode" value="cors"/>
+    <header name="Sec-Fetch-Site" value="cross-site"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+x-amz-id-2: PbvQ9PihzFW+pJCgtJAuMwPEVUr3CyuM8glSTH3ByxCKjudvlBzHoYJ7fCLszTpBa63ze3QmvZbuL7I4fpta1BsyrNoF2D9b+KHfN8ei8ko=&#xd;
+x-amz-request-id: 9SXEM964T2PT2BDA&#xd;
+Date: Wed, 05 Nov 2025 07:44:50 GMT&#xd;
+Access-Control-Allow-Origin: *&#xd;
+Access-Control-Allow-Methods: POST, GET, PUT&#xd;
+Access-Control-Allow-Headers: content-type, x-amz-meta-id&#xd;
+Access-Control-Max-Age: 0&#xd;
+Vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method&#xd;
+Content-Length: 0&#xd;
+Server: AmazonS3</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1"
+    binaryFileName="recorded-resources/2e9c5fd9-0365-44cf-80bd-ca4435d1a565"
+    binaryType="FILE"
+    eTag="&quot;3cc93039bcf26f4f5ee9ec7eaab15563&quot;"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="PUT"
+    name="/1894acbe-243d-4116-a34e-168442027686_1762328688679.pdf"
+    path="/${C_URLID}.pdf" postType="2"
+    recordedArtifactZipFileName="team/vus/15_@r4_@pre@completion/%resources%/recorded-artifacts/68ad87fd-91b5-4be5-b3b0-32e6d4253e28.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com"
+    slaProfileEnabled="false" uid="3cc76f7e-790a-4917-ab35-871a07ca03b2" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_fb8d3af9-8e7e-4e48-ab11-e48dcead586b</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2e9c5fd9-0365-44cf-80bd-ca4435d1a565.txt</requestContentFileDescription>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Security-Token"
+        recordRawValue="IQoJb3JpZ2luX2VjELv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkYwRAIgJe0hdtV6Q22ScfCkKXEIRcmn1%2FBgvy%2BRuBRJTrYVv1cCIA3ducUOQqABK%2F3UA6pEESG4Jt%2Bixv0MJA07xtByGR5uKtMFCIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQABoMNDcxMTEyOTUwMDczIgwWLgV6oEHQ7WMwSdoqpwV%2BvXgQo0%2BW8Iam5ZHkefTZ%2BxdT%2BRr8SamOVGY%2BF1OiveBpc9IBASxJPZqJllf5uVD9puyGBmRPv3LpbkiRnuuQnrPUTKsXl6DA9GQpPxSWHWJb0Eh93I0TCxAu9OyMKB1kh94udg5Bzc86eYQDBW%2BmyzmRf81gD%2BIdgJc%2BCZSbSfRMlHUUtfxpM4boa11POy%2BMZaF9j9u3fvHI2AgfCxkDTfgZRzbxo17BDnpFdDJndINAzma2dS5Jzi9f%2F2qCJ023lfHikO9%2F0co32NVmbKzMvjDBUHY9T6fdsRZ6h0XUX2AlJxCWkG1nopOYD0Ud3PgFTuvfobt3fJdw%2FvsEaP6wu7GZcf%2BDgy8CkF9FthHyi6UxPdulvgQkKY4G6IOnt1e62ljpzfxL%2BJdxct186KcFhl%2Fw5%2BIxX9zLAfA3YegN7HN4KsHdS%2BA4lnRqlHPCagbZXA4CP4%2F0Ao1ntJXSt%2FoOSHy13iiubiVbyK6U1paSQ0ZZIvSzcSt8KdjKkUvP%2Fzn8glyqkHHNykz4w2P4gIGFEYqE7%2BgQanoWff2eI4%2BvMz%2F4bpd01Gk%2BL312h%2Fv2ckEk4fsaCKEGKUPo%2FPIG%2FFo%2BUyacKFsafoaTktUaJWUKLBcxK1asZPJ4rmuO56esMjGL27bhWH9eS%2F9EhrIEacK61cY%2B7r4Mhscsfah1USLYApzpriJUDfscUYzmnJkUMYtTuZXuxnFwFwYFapZ365ZnG5L%2Ba9OJu%2F1k3cvwE6KI3S6BfkpbhbS1c2L%2BV5cMh3NdpAJXiY2hQ6Iv1J7edpar9fr4CwfHj9icIBw3Jm6DxuvWImQgR0RQq2jdhPzAy70X%2FIB6kfH1kIjJ4F85WPUPbVTR2vwe62t6B1Ew8jwhkLsNzIu82F8FwFn9dgzx10R1%2FD%2FqG9cHMM7%2BqsgGOrIBmbzvgV9%2FbUgKvRW69gExcX1ovH%2Fl%2BLPsEg4vQhWjbIEQYFE71YmikQSGaxN8bylp6wDePiwHSy4yRNf7kHN2LPnM465cyKYLFOSqPKyta%2BLP3gSjs8AsR5URleXuy2BZjuxlP7XW1ipw0hiEOKzE%2BNCKn%2FsYG6NuqKg6JxDxdc1fuTUxvKr401y2Zt5c3jgMqHklnrAiDhS58Q7hHLSAkZePSEeVfQ71ZY7xDsZxFOSsEQ%3D%3D"
+        separator="=" value="${C_Security-Toke}" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Algorithm" recordRawValue="AWS4-HMAC-SHA256"
+        separator="=" value="${C_X-Amz-Algorithm}" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Date" recordRawValue="20251105T074448Z"
+        separator="=" value="${C_X-Amz-Date}" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-SignedHeaders" recordRawValue="host%3Bx-amz-meta-id"
+        separator="=" value="host;x-amz-meta-id" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Credential"
+        recordRawValue="ASIAW3MEFEE4WHD6NUTE%2F20251105%2Fap-southeast-1%2Fs3%2Faws4_request"
+        separator="=" value="${C_X-Amz-Credential}" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Expires" recordRawValue="300" separator="="
+        value="300" valueMode="USE_VALUE"/>
+    <urlPostParameter encodeName="true" encodeValue="true"
+        name="X-Amz-Signature"
+        recordRawValue="1d8095f5255f5b9a6631ab472d3138ad0f9785360dcefea79ef460593b96ebc4"
+        separator="=" value="${C_X-Amz-Signature}" valueMode="USE_VALUE"/>
+    <header name="Accept" value="application/json, text/plain, */*"/>
+    <header name="Accept-Encoding" value="gzip, deflate, br, zstd"/>
+    <header name="Accept-Language" value="en-US,en;q=0.9"/>
+    <header name="Connection" value="keep-alive"/>
+    <header name="Content-Type" value="application/pdf"/>
+    <header name="Host" value="sst-s3-sla-dcp-uatez-docs-scan-stg-01.s3.ap-southeast-1.amazonaws.com"/>
+    <header name="Origin" value="https://demo-dcp.sla.gov.sg"/>
+    <header name="Referer" value="https://demo-dcp.sla.gov.sg/"/>
+    <header name="sec-ch-ua" value="&quot;Chromium&quot;;v=&quot;142&quot;, &quot;Google Chrome&quot;;v=&quot;142&quot;, &quot;Not_A Brand&quot;;v=&quot;99&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="Sec-Fetch-Dest" value="empty"/>
+    <header name="Sec-Fetch-Mode" value="cors"/>
+    <header name="Sec-Fetch-Site" value="cross-site"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"/>
+    <header name="x-amz-meta-id" value="${C_documentId}"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+x-amz-id-2: ouVZeZHN0nMGMRRq3LNUYcYoWsjqh0iFQ/RCbeU5NSQG06AieuvKwUsMqkvzhcz2JCTU58CTWbacJsW/KKf610kPtiFPxeLcI3YIHJ6xGAg=&#xd;
+x-amz-request-id: G2KZ7HY4N306ZH7N&#xd;
+Date: Wed, 05 Nov 2025 07:44:51 GMT&#xd;
+Access-Control-Allow-Origin: *&#xd;
+Access-Control-Allow-Methods: POST, GET, PUT&#xd;
+Access-Control-Max-Age: 0&#xd;
+Vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method&#xd;
+x-amz-version-id: VBtsNHacoLyNy6AtnGnziwpYgm5ayV7B&#xd;
+x-amz-server-side-encryption: aws:kms&#xd;
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:ap-southeast-1:471112950073:key/7e537441-2291-4a72-a2d4-c26401d0fa3d&#xd;
+ETag: "4938249bc967c5f857ec170469ac2407"&#xd;
+x-amz-checksum-crc64nvme: mnS26tvJeZg=&#xd;
+x-amz-checksum-type: FULL_OBJECT&#xd;
+Content-Length: 0&#xd;
+Server: AmazonS3</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

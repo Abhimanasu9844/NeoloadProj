@@ -1,0 +1,1 @@
+<variable-currentdate inc-type="3" inc-value="14" name="ExpiryDate" order="1" pattern="yyyy-MM-dd" policy="1" range="2" uid="39da1196-6c62-4017-b2e7-7d85524e00ee" whenOutOfValues="CYCLE_VALUES"/>

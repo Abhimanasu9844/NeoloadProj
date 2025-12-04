@@ -1,0 +1,4 @@
+<delay-action duration="0" isThinkTime="true"
+    name="====TC4_PL_OTP Exercise ====" timeMode="MODE_RANGE_THINK_TIME"
+    timeRangeEnd="${ThinkTime.N_Max_ThinkTime}"
+    timeRangeStart="${ThinkTime.N_Min_ThinkTime}" uid="f0b9d768-6681-4406-b7ac-f313c7b5f131"/>

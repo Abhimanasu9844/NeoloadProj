@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC2_PL Accept Invite_05_Search"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="78186c56-f8d6-4fc5-adc7-15cdf1a97b93" weightsEnabled="false">
+    <weighted-embedded-action uid="a30570a4-aaca-4665-bacc-1ae46fa6c03d"/>
+    <weighted-embedded-action uid="b1103fc5-f931-4c21-b810-d4534a2f392c"/>
+</basic-logical-action-container>

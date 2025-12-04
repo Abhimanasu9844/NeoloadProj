@@ -1,0 +1,12 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC5_PL_04_Dashboard Loading" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="f5cd1fb0-a6bd-437e-8684-c210979818c4" weightsEnabled="false">
+    <weighted-embedded-action uid="e93e5838-545e-4ed0-b28e-99d83e212788"/>
+    <weighted-embedded-action uid="77696935-9519-42a5-9f03-cc6f5cce4d37"/>
+    <weighted-embedded-action uid="195dfdaf-31a2-47f4-88e4-9065df1eee2c"/>
+    <weighted-embedded-action uid="9bcb1fab-e34a-42f2-bb41-87f644abd97d"/>
+    <weighted-embedded-action uid="03ddfd5d-4544-4ddc-ad3c-6eb89d94e7ea"/>
+    <weighted-embedded-action uid="22203b03-6a05-45d2-baeb-d0b89a4c4009"/>
+    <weighted-embedded-action uid="f9d39dba-ca7c-4f55-90d1-c309721a173e"/>
+</basic-logical-action-container>

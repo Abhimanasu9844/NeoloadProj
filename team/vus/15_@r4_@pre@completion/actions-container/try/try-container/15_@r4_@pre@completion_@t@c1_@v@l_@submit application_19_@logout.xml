@@ -1,0 +1,10 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_19_Logout"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="ab843fcb-bc6f-4c06-89ce-acdb36415e6f" weightsEnabled="false">
+    <weighted-embedded-action uid="7f020154-0b6e-492c-8903-74effa1dfe04"/>
+    <weighted-embedded-action uid="8c022a2f-c2b0-401f-8a7d-44c1dea12259"/>
+    <weighted-embedded-action uid="dbb736c1-a996-4a88-b329-b015b19a2718"/>
+    <weighted-embedded-action uid="39c9a7dc-49c4-45e3-8ae2-4b96e52716e7"/>
+</basic-logical-action-container>

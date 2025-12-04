@@ -1,0 +1,11 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC4_PL_OTP Exercised_08_Click on Upload Document"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="30cf55f9-76ee-4655-aed6-cc0a8feb2f4d" weightsEnabled="false">
+    <weighted-embedded-action uid="2b856573-b17f-4286-973a-9c5ddf4f4aee"/>
+    <weighted-embedded-action uid="340faed0-3a3c-4db4-9a97-74ef0bdbb4a7"/>
+    <weighted-embedded-action uid="9fa22b00-6dcb-49d6-b885-d7ee4cc7739b"/>
+    <weighted-embedded-action uid="7cf288b3-2342-4110-b18d-b422501e105c"/>
+    <weighted-embedded-action uid="5ac559a4-ea20-46ba-9a33-90c6a58aa207"/>
+</basic-logical-action-container>

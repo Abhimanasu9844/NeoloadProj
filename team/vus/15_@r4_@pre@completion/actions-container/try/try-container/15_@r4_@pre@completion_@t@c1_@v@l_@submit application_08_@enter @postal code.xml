@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC1_VL_Submit application_08_Enter Postal code"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="1528072c-ed2c-4d91-b307-603c85d34f70" weightsEnabled="false">
+    <weighted-embedded-action uid="85914286-0248-4809-b687-7965b5a3c0fe"/>
+</basic-logical-action-container>

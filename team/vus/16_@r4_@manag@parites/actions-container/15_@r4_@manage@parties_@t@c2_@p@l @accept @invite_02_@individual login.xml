@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC2_PL Accept Invite_02_Individual login"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="74794a52-b2d6-42d8-af55-d1fe73893fbf" weightsEnabled="false">
+    <weighted-embedded-action uid="544297fb-0bb4-4ff3-bda6-efb6570717d3"/>
+</basic-logical-action-container>

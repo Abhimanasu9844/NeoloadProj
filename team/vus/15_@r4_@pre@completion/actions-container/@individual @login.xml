@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" enabled="false"
+    execution-type="0" name="Individual Login" pacingEnd="0"
+    pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+    slaProfileEnabled="false" uid="1635b5bb-1de2-483a-b3ad-667b2ea3aacb" weightsEnabled="false">
+    <weighted-embedded-action uid="7f8d692a-fb14-4264-b114-151eec596cbd"/>
+    <weighted-embedded-action uid="0f92ef96-1505-4c4a-b9a1-f4f7fc2c032e"/>
+</basic-logical-action-container>

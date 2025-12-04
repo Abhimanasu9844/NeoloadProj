@@ -1,0 +1,19 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="16_R4_ManageParties_TC1_VL_Submit application_11_Click on Save&amp; NExt"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="a5c0dfc8-6782-41f1-9d3a-34a354254840" weightsEnabled="false">
+    <weighted-embedded-action uid="6422e7cc-a1bf-451f-aeda-370c416aa4a1"/>
+    <weighted-embedded-action uid="9f562d76-f62e-42d0-9de7-66ad3ab9b368"/>
+    <weighted-embedded-action uid="ae5caffe-0675-407b-89c2-d8601f9917c7"/>
+    <weighted-embedded-action uid="57d7fb19-e481-48ed-99a9-f689a65a7298"/>
+    <weighted-embedded-action uid="d0ea92d2-9e89-49d3-863e-9d640251ddc9"/>
+    <weighted-embedded-action uid="72098c30-6de9-40d2-a19b-4752671497f2"/>
+    <weighted-embedded-action uid="e05d264c-d4c5-4b24-8c75-aadeeff85c9c"/>
+    <weighted-embedded-action uid="fa065e0b-2ecb-4546-ad37-935722c85ac2"/>
+    <weighted-embedded-action uid="8d438e8e-2def-4f3a-984d-0e9f3ae023eb"/>
+    <weighted-embedded-action uid="a3eed1ab-a21c-4e11-9fbe-e144e1431ccf"/>
+    <weighted-embedded-action uid="a5fcaf36-1158-4563-b538-7f9d4d8f1fb0"/>
+    <weighted-embedded-action uid="a0c0dcfd-0697-4903-a5b8-0ea464963f98"/>
+    <weighted-embedded-action uid="3c0a1495-f6f3-4f6e-b9db-85990d9a05cd"/>
+</basic-logical-action-container>

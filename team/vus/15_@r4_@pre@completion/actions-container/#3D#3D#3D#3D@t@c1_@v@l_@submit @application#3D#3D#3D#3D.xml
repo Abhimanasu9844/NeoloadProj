@@ -1,0 +1,5 @@
+<delay-action duration="0" isThinkTime="true"
+    name="====TC1_VL_Submit Application===="
+    timeMode="MODE_RANGE_THINK_TIME"
+    timeRangeEnd="${ThinkTime.N_Max_ThinkTime}"
+    timeRangeStart="${ThinkTime.N_Min_ThinkTime}" uid="37cf7d4f-9f28-4823-b506-52bcbe1b6a1e"/>

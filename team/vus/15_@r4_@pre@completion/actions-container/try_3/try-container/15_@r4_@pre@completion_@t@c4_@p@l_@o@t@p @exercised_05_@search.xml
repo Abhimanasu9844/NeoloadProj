@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_PreCompletion_TC4_PL_OTP Exercised_05_Search"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="4bd60d23-f24e-449e-847e-4578e82508ef" weightsEnabled="false">
+    <weighted-embedded-action uid="43e4b369-132b-438b-9737-76d1eda0cbdf"/>
+    <weighted-embedded-action uid="76ca1dec-aef1-4a41-b67f-fea6eb463edf"/>
+</basic-logical-action-container>

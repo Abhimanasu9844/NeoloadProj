@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="15_R4_ManageParties_TC4_PL_OTP Exercised_03_Login"
+    pacingEnd="0" pacingMode="MODE_NO_PACING" pacingStart="0"
+    pacingValue="0" slaProfileEnabled="false"
+    uid="26fd15c6-e7e5-4335-8b5f-4724660c8ea1" weightsEnabled="false">
+    <weighted-embedded-action uid="ef126d7a-7f78-453d-9da1-491c7c312d84"/>
+    <weighted-embedded-action uid="abb5db3c-fd13-449c-8ad0-4a95723423c7"/>
+</basic-logical-action-container>
